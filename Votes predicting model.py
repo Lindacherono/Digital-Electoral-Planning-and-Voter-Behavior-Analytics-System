@@ -8,22 +8,57 @@ Original file is located at
 """
 
 import pandas as pd
-felo= pd.read_csv('/content/SOCIALS .csv')
-print("Shape of the social_media:",felo.shape)
-felo.head(1000)
-
-import pandas as pd
+import joblib
 from sklearn.model_selection import train_test_split
 from sklearn.tree import DecisionTreeClassifier
 from sklearn.metrics import accuracy_score, classification_report, confusion_matrix
-felo =pd.read_csv('/content/SOCIALS .csv')
-x= felo.drop('LIKES', axis =1)
-y= felo['VOTE OUTCOME']
-X_train, X_test, y_train, y_test = train_test_split(x,y, test_size=0.4, random_state=65)
-felo= DecisionTreeClassifier(criterion= 'entropy',random_state=62)
-felo.fit(X_train, y_train)
+from sklearn import tree
+from sklearn.datasets import load_iris
+import matplotlib.pyplot as plt
+import tkinter as tk
+from tkinter import ttk, messagebox
 
-y_prediction= felo.predict(X_test)
+import os
+
+# Try to load CSV file from current directory or create sample data if not found
+csv_path = 'SOCIALS.csv'
+if not os.path.exists(csv_path):
+    print(f"Warning: {csv_path} not found. Using sample data for demonstration.")
+    felo = pd.DataFrame({
+        'Voter ID': [1, 2, 3, 4, 5, 6, 7, 8],
+        'Age': [25, 30, 28, 35, 32, 27, 29, 31],
+        'Twitter Usage': [10, 15, 12, 20, 18, 14, 16, 13],
+        'Facebook Usage': [50, 60, 55, 70, 65, 58, 62, 60],
+        'Instagram Usage': [30, 40, 35, 45, 42, 38, 40, 39],
+        'LinkedIn Usage': [5, 8, 6, 10, 9, 7, 8, 8],
+        'Sentiment Score': [0.5, 0.6, 0.55, 0.7, 0.65, 0.58, 0.62, 0.6],
+        'Voting Preference': ['Candidate A', 'Candidate B', 'Candidate A', 'Candidate B', 'Candidate A', 'Candidate B', 'Candidate A', 'Candidate B']
+    })
+else:
+    felo = pd.read_csv(csv_path)
+
+from sklearn.preprocessing import LabelEncoder
+
+print("Shape of the social_media:", felo.shape)
+print(felo.head())
+
+# Encode categorical columns
+le_dict = {}
+for col in felo.columns:
+    if felo[col].dtype == 'object' and col != 'Voting Preference':
+        le = LabelEncoder()
+        felo[col] = le.fit_transform(felo[col])
+        le_dict[col] = le
+
+# Prepare data for training
+X = felo.drop('Voting Preference', axis=1)
+y = felo['Voting Preference']
+X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.4, random_state=65)
+classifier = DecisionTreeClassifier(criterion='entropy', random_state=62)
+classifier.fit(X_train, y_train)
+print("Model trained successfully!")
+
+y_prediction= classifier.predict(X_test)
 print(y_prediction)
 
 accuracy = accuracy_score(y_test,y_prediction)
@@ -36,44 +71,65 @@ conf_matrix= confusion_matrix (y_test,y_prediction)
 print ("Confusion Matrix")
 print(conf_matrix)
 
-from sklearn import tree
-from sklearn.datasets import load_files, load_iris
-import matplotlib.pyplot as plt
 iris = load_iris()
 plt.figure(figsize=(15,10))
 vao = tree.DecisionTreeClassifier()
 vao.fit(iris.data, iris.target)
-tree.plot_tree(felo, filled=True)
+tree.plot_tree(classifier, filled=True)
 plt.show()
 
 import joblib
-felo = DecisionTreeClassifier(random_state= 62)
-felo.fit(X_train, y_train)
-joblib.dump(felo, 'decision_tree_model.pkl')
+classifier = DecisionTreeClassifier(random_state= 62)
+classifier.fit(X_train, y_train)
+joblib.dump(classifier, 'decision_tree_model.pkl')
+print("Model saved as 'decision_tree_model.pkl'")
 
-import joblib
-import pandas as pd
-
-loaded_model = joblib.load('/content/decision_tree_model.pkl')
+loaded_model = joblib.load('decision_tree_model.pkl')
 
 new_data = pd.DataFrame({
-    'LIKES': [4882, 2447, 4627, 484, 747, 2632, 4927],
-    'AGE': [32, 44, 28, 67, 66, 24, 31],
-    'SHARES': [99, 109, 192, 129, 178, 176, 192],
-    'COMMENTS': [321, 123, 109, 99, 190, 92, 126],
-    'ADDRESS IN P.O BOX': [3432, 4532, 5323, 2442, 5332, 5432, 5643],
-    'FOLLOWING': [233, 5567, 6643, 6753, 754, 754, 7456],
-    'DONATION TO CANDIDATE 1': [244, 0, 4344, 0, 34, 0, 0],
-    'DONATION TO CANDIDATE 2': [0, 2342, 566, 455, 0, 565, 754],
-    'FOLOWERS': [233, 454, 554, 643, 89, 0, 343],
-    'NO OF POSTS': [23, 434, 43, 553, 65, 754, 0],
-    'USER ID': [2333, 5574, 7654, 754, 7743, 7643, 5433],
-    'VOTE OUTCOME': [1, 2, 2, 2, 2, 1, 2],
+    'Voter ID': [1, 2, 3, 4, 5, 6, 7],
+    'Age': [32, 44, 28, 67, 66, 24, 31],
+    'Twitter Usage': [99, 109, 192, 129, 178, 176, 192],
+    'Facebook Usage': [321, 123, 109, 99, 190, 92, 126],
+    'Instagram Usage': [50, 60, 55, 70, 65, 58, 62],
+    'LinkedIn Usage': [10, 15, 12, 20, 18, 14, 16],
+    'Sentiment Score': [0.5, 0.6, 0.55, 0.7, 0.65, 0.58, 0.62],
 })
 
-X_new_data = new_data.drop('VOTE OUTCOME', axis=1)
-vote_outcome_mapping = {1: "VOTED FOR CANDIDATE 1", 2: "VOTED FOR CANDIDATE 2"}
+X_new_data = new_data
+predictions = loaded_model.predict(X_new_data)
+vote_outcome_mapping = {'Candidate A': "CANDIDATE A", 'Candidate B': "CANDIDATE B"}
 
 for i, prediction in enumerate(predictions):
     label = vote_outcome_mapping[prediction]
     print(f"Data {i + 1}: predicted Outcome = {label}")
+
+class VotePredictorApp:
+    def __init__(self, root):
+        self.root = root
+        self.root.title("Vote Outcome Predictor")
+
+        self.entries = {}
+        fields = ['Voter ID', 'Age', 'Twitter Usage', 'Facebook Usage',
+                  'Instagram Usage', 'LinkedIn Usage', 'Sentiment Score']
+        
+        for idx, field in enumerate(fields):
+            label = ttk.Label(root, text=field)
+            label.grid(row=idx, column=0, padx=10, pady=5)
+            entry = ttk.Entry(root)
+            entry.grid(row=idx, column=1, padx=10, pady=5)
+            self.entries[field] = entry
+
+        self.predict_button = ttk.Button(root, text="Predict Vote Outcome", command=self.predict_vote_outcome)
+        self.predict_button.grid(row=len(fields), columnspan=2, pady=10)
+
+    def predict_vote_outcome(self):
+        try:
+            input_data = {field: float(self.entries[field].get()) for field in self.entries}
+            input_df = pd.DataFrame([input_data])
+            prediction = loaded_model.predict(input_df)[0]
+            vote_outcome_mapping = {'Candidate A': "CANDIDATE A", 'Candidate B': "CANDIDATE B"}
+            result = vote_outcome_mapping[prediction]
+            messagebox.showinfo("Prediction Result", f"The predicted vote outcome is: {result}")
+        except ValueError:
+            messagebox.showerror("Input Error", "Please enter valid numeric values for all fields.")

@@ -1,0 +1,1001 @@
+Voter ID,Age,Gender,Location Type,Education,Media Source,Sentiment Score,Voting Preference
+1,56,Male,Rural,Diploma,TV,0.87,Candidate A
+2,69,Male,Rural,Master’s,Social Media,0.08,Candidate B
+3,46,Female,Rural,PhD,Newspaper,0.88,Candidate A
+4,32,Male,Rural,PhD,Social Media,-0.56,Candidate B
+5,60,Male,Rural,Diploma,Online News,0.45,Candidate A
+6,25,Female,Urban,Bachelor’s,Online News,0.23,Candidate A
+7,78,Male,Urban,PhD,Online News,0.48,Candidate A
+8,38,Male,Urban,Master’s,Social Media,-0.57,Candidate B
+9,56,Male,Rural,PhD,Online News,0.33,Candidate B
+10,75,Male,Rural,Master’s,TV,-0.0,Candidate B
+11,36,Male,Rural,Diploma,Online News,0.49,Candidate B
+12,40,Female,Urban,PhD,Radio,-0.35,Candidate B
+13,28,Male,Rural,Master’s,Social Media,0.78,Candidate A
+14,28,Male,Urban,Diploma,Radio,-0.83,Candidate B
+15,41,Male,Urban,Bachelor’s,Online News,0.61,Candidate B
+16,70,Male,Rural,Master’s,TV,0.72,Candidate A
+17,53,Male,Rural,Bachelor’s,Newspaper,0.63,Candidate A
+18,57,Female,Urban,Bachelor’s,Online News,0.03,Candidate B
+19,41,Male,Rural,High School,TV,-0.12,Candidate A
+20,20,Female,Urban,PhD,Social Media,0.99,Candidate B
+21,39,Female,Rural,Master’s,Radio,-0.54,Candidate B
+22,70,Male,Rural,Bachelor’s,Radio,0.09,Candidate A
+23,19,Male,Urban,High School,Radio,0.34,Candidate B
+24,41,Male,Rural,Diploma,Social Media,0.4,Candidate B
+25,61,Male,Urban,Master’s,TV,-0.59,Candidate A
+26,47,Female,Rural,Bachelor’s,Social Media,0.31,Candidate B
+27,55,Male,Urban,PhD,Radio,0.64,Candidate B
+28,19,Male,Urban,High School,Online News,-0.9,Candidate B
+29,77,Male,Rural,Bachelor’s,Newspaper,0.82,Candidate A
+30,38,Male,Urban,PhD,Social Media,-0.94,Candidate B
+31,50,Male,Rural,Bachelor’s,Social Media,-0.29,Candidate B
+32,29,Male,Rural,Master’s,TV,-0.97,Candidate A
+33,75,Female,Rural,Master’s,TV,-0.85,Candidate B
+34,39,Female,Urban,Master’s,Social Media,0.82,Candidate B
+35,78,Male,Urban,High School,Radio,-0.29,Candidate A
+36,61,Male,Rural,Master’s,Newspaper,-0.15,Candidate A
+37,42,Male,Rural,PhD,TV,-0.57,Candidate B
+38,66,Female,Urban,Bachelor’s,Radio,0.19,Candidate B
+39,44,Male,Rural,Diploma,Online News,0.19,Candidate B
+40,76,Female,Rural,PhD,TV,-0.26,Candidate B
+41,59,Male,Urban,PhD,Radio,-0.33,Candidate A
+42,45,Male,Rural,Master’s,Radio,0.77,Candidate B
+43,77,Male,Urban,High School,Newspaper,-0.23,Candidate A
+44,33,Male,Rural,Bachelor’s,Newspaper,-0.01,Candidate A
+45,32,Female,Urban,High School,Online News,-0.43,Candidate B
+46,79,Female,Rural,Bachelor’s,Radio,0.57,Candidate B
+47,79,Male,Rural,Bachelor’s,Radio,-0.21,Candidate A
+48,64,Male,Urban,High School,Newspaper,0.03,Candidate A
+49,79,Female,Rural,PhD,TV,-0.49,Candidate B
+50,68,Female,Urban,Bachelor’s,TV,0.98,Candidate A
+51,61,Female,Rural,High School,Social Media,-0.42,Candidate A
+52,72,Female,Urban,Bachelor’s,Newspaper,0.54,Candidate A
+53,69,Male,Urban,Diploma,Social Media,-0.15,Candidate B
+54,74,Female,Urban,PhD,Newspaper,-0.59,Candidate B
+55,20,Male,Urban,Master’s,Online News,0.6,Candidate A
+56,54,Female,Rural,Bachelor’s,Radio,-0.33,Candidate A
+57,68,Female,Rural,Diploma,Online News,0.73,Candidate B
+58,24,Female,Urban,Master’s,Newspaper,0.83,Candidate A
+59,38,Female,Urban,Master’s,Radio,0.72,Candidate A
+60,26,Female,Urban,Bachelor’s,TV,-0.93,Candidate B
+61,56,Male,Rural,High School,TV,0.57,Candidate A
+62,35,Male,Rural,Bachelor’s,Social Media,-0.18,Candidate B
+63,21,Female,Rural,Diploma,Newspaper,0.75,Candidate A
+64,42,Female,Rural,Master’s,Newspaper,0.28,Candidate B
+65,77,Male,Urban,Bachelor’s,TV,0.67,Candidate A
+66,31,Female,Urban,High School,Online News,-0.0,Candidate A
+67,67,Female,Urban,Bachelor’s,Radio,0.07,Candidate B
+68,75,Male,Rural,PhD,Online News,-0.71,Candidate B
+69,26,Female,Rural,High School,Online News,0.57,Candidate B
+70,43,Female,Rural,Diploma,TV,-0.16,Candidate B
+71,70,Male,Urban,Master’s,TV,0.0,Candidate B
+72,19,Male,Urban,Bachelor’s,TV,0.57,Candidate A
+73,37,Male,Rural,High School,Social Media,0.2,Candidate B
+74,45,Female,Urban,PhD,Online News,-0.6,Candidate B
+75,64,Male,Rural,High School,Newspaper,0.18,Candidate B
+76,77,Male,Rural,PhD,Radio,-0.18,Candidate B
+77,24,Male,Urban,Diploma,Social Media,-0.06,Candidate B
+78,61,Male,Rural,Master’s,Newspaper,-0.94,Candidate B
+79,78,Male,Urban,Diploma,Online News,-0.58,Candidate B
+80,25,Male,Rural,Bachelor’s,TV,-0.44,Candidate B
+81,64,Female,Urban,High School,Online News,0.43,Candidate B
+82,52,Female,Urban,PhD,Radio,-0.98,Candidate A
+83,31,Male,Urban,PhD,Social Media,-0.18,Candidate B
+84,34,Male,Rural,High School,Social Media,0.85,Candidate B
+85,53,Male,Rural,High School,Radio,-0.78,Candidate B
+86,67,Female,Urban,Bachelor’s,Newspaper,0.03,Candidate A
+87,57,Female,Urban,Diploma,Newspaper,0.57,Candidate A
+88,21,Female,Rural,PhD,Social Media,0.89,Candidate B
+89,19,Female,Rural,Bachelor’s,Social Media,0.49,Candidate A
+90,79,Female,Rural,Diploma,TV,0.44,Candidate B
+91,23,Female,Urban,Bachelor’s,Newspaper,0.65,Candidate A
+92,71,Female,Rural,PhD,Radio,-0.11,Candidate B
+93,59,Female,Rural,High School,Newspaper,0.61,Candidate A
+94,21,Female,Urban,High School,TV,-0.98,Candidate A
+95,71,Male,Rural,Diploma,Social Media,0.85,Candidate B
+96,46,Male,Rural,Master’s,Social Media,-0.11,Candidate A
+97,35,Male,Rural,Diploma,TV,0.11,Candidate A
+98,43,Male,Urban,Master’s,Radio,-0.49,Candidate B
+99,61,Female,Urban,Bachelor’s,Social Media,0.49,Candidate B
+100,51,Female,Urban,Bachelor’s,Online News,-0.85,Candidate B
+101,27,Male,Urban,PhD,Social Media,0.75,Candidate B
+102,79,Female,Urban,Master’s,Online News,0.66,Candidate B
+103,53,Male,Urban,PhD,TV,-0.57,Candidate A
+104,31,Female,Urban,High School,TV,0.62,Candidate A
+105,48,Male,Rural,Master’s,Social Media,0.57,Candidate A
+106,65,Female,Rural,Diploma,Newspaper,0.26,Candidate B
+107,32,Female,Urban,High School,Online News,-0.25,Candidate A
+108,25,Male,Rural,High School,Radio,-0.46,Candidate A
+109,31,Female,Rural,Diploma,Social Media,-0.54,Candidate B
+110,40,Male,Urban,High School,Radio,-0.36,Candidate B
+111,77,Male,Rural,Master’s,Social Media,0.81,Candidate A
+112,74,Male,Rural,PhD,Newspaper,-0.84,Candidate A
+113,79,Male,Rural,High School,Newspaper,0.66,Candidate A
+114,57,Female,Rural,Master’s,Newspaper,-0.3,Candidate B
+115,38,Female,Rural,Bachelor’s,Newspaper,0.04,Candidate A
+116,33,Female,Urban,Master’s,TV,0.59,Candidate A
+117,62,Male,Urban,PhD,TV,0.77,Candidate A
+118,35,Female,Urban,Master’s,Online News,-0.31,Candidate B
+119,64,Male,Rural,Diploma,Radio,-0.08,Candidate A
+120,70,Female,Urban,PhD,Social Media,-0.17,Candidate B
+121,41,Female,Rural,Bachelor’s,Social Media,-0.97,Candidate B
+122,43,Female,Rural,Diploma,TV,-0.41,Candidate A
+123,42,Male,Rural,Master’s,Social Media,-0.08,Candidate A
+124,77,Female,Rural,PhD,TV,-0.18,Candidate B
+125,77,Female,Urban,Bachelor’s,Online News,0.44,Candidate B
+126,77,Male,Urban,Diploma,Radio,-0.23,Candidate B
+127,62,Female,Rural,Bachelor’s,Online News,-0.02,Candidate B
+128,58,Male,Urban,Master’s,Newspaper,-0.14,Candidate A
+129,46,Female,Rural,Bachelor’s,Newspaper,0.48,Candidate A
+130,32,Male,Urban,High School,Newspaper,0.73,Candidate A
+131,62,Male,Urban,Diploma,Online News,0.06,Candidate A
+132,18,Female,Rural,Bachelor’s,Social Media,0.58,Candidate B
+133,42,Male,Urban,Master’s,Radio,-0.41,Candidate A
+134,24,Male,Rural,Master’s,Newspaper,0.08,Candidate A
+135,26,Male,Urban,Bachelor’s,Newspaper,-0.31,Candidate B
+136,41,Male,Rural,Master’s,Newspaper,-0.17,Candidate B
+137,18,Male,Rural,PhD,Radio,0.46,Candidate A
+138,61,Male,Urban,PhD,Newspaper,0.76,Candidate A
+139,25,Female,Urban,PhD,Radio,-0.76,Candidate B
+140,41,Male,Rural,High School,Newspaper,0.27,Candidate A
+141,28,Male,Urban,Bachelor’s,Online News,0.16,Candidate A
+142,68,Female,Urban,High School,Online News,-0.76,Candidate B
+143,34,Female,Rural,Master’s,Radio,-0.58,Candidate B
+144,25,Female,Rural,High School,Online News,-0.38,Candidate A
+145,52,Female,Urban,Master’s,Radio,-0.67,Candidate B
+146,52,Female,Rural,Master’s,Online News,-0.51,Candidate B
+147,50,Female,Rural,Diploma,Online News,-0.46,Candidate B
+148,76,Female,Rural,PhD,Radio,-0.33,Candidate A
+149,22,Male,Urban,Master’s,Social Media,0.5,Candidate A
+150,59,Male,Urban,Diploma,Online News,0.14,Candidate A
+151,56,Female,Rural,PhD,Newspaper,0.97,Candidate A
+152,75,Male,Urban,Master’s,Social Media,-0.17,Candidate B
+153,58,Male,Rural,Master’s,Radio,0.51,Candidate A
+154,45,Male,Urban,High School,Social Media,0.74,Candidate B
+155,24,Female,Rural,High School,TV,0.36,Candidate B
+156,26,Female,Rural,PhD,TV,-0.18,Candidate A
+157,25,Male,Urban,Master’s,Online News,0.51,Candidate B
+158,29,Female,Rural,Bachelor’s,Online News,-0.59,Candidate B
+159,51,Male,Urban,High School,Newspaper,-0.34,Candidate A
+160,50,Male,Urban,PhD,Social Media,0.09,Candidate A
+161,65,Male,Rural,Master’s,TV,0.15,Candidate A
+162,72,Male,Rural,Master’s,Online News,-0.96,Candidate B
+163,40,Female,Urban,Bachelor’s,Social Media,0.89,Candidate A
+164,79,Female,Rural,PhD,Online News,0.39,Candidate A
+165,41,Female,Rural,Master’s,Online News,-0.01,Candidate A
+166,54,Male,Rural,High School,TV,0.87,Candidate A
+167,52,Female,Rural,Bachelor’s,TV,-0.12,Candidate A
+168,61,Male,Rural,PhD,Online News,0.96,Candidate B
+169,57,Female,Urban,Bachelor’s,Radio,0.02,Candidate A
+170,39,Male,Urban,High School,Online News,-0.77,Candidate B
+171,44,Male,Rural,PhD,Online News,0.53,Candidate B
+172,52,Male,Rural,Bachelor’s,Newspaper,0.36,Candidate B
+173,18,Female,Rural,Diploma,Newspaper,0.55,Candidate A
+174,52,Female,Urban,High School,Newspaper,0.9,Candidate A
+175,54,Female,Rural,High School,Radio,0.55,Candidate B
+176,64,Female,Urban,High School,Radio,0.22,Candidate A
+177,31,Male,Urban,Diploma,Online News,0.71,Candidate B
+178,20,Female,Urban,Diploma,Newspaper,0.35,Candidate B
+179,18,Female,Rural,Master’s,Radio,-0.18,Candidate A
+180,22,Male,Urban,Bachelor’s,TV,0.77,Candidate A
+181,43,Male,Rural,Master’s,Online News,-0.56,Candidate B
+182,72,Male,Urban,Bachelor’s,Social Media,0.43,Candidate A
+183,31,Female,Rural,Diploma,Online News,0.76,Candidate B
+184,56,Male,Urban,Diploma,Social Media,0.46,Candidate A
+185,44,Male,Rural,Master’s,Newspaper,0.39,Candidate A
+186,26,Male,Urban,PhD,Social Media,0.51,Candidate A
+187,32,Female,Rural,Master’s,Newspaper,-0.07,Candidate A
+188,32,Male,Rural,Bachelor’s,TV,0.75,Candidate A
+189,43,Female,Rural,Master’s,Social Media,-0.59,Candidate B
+190,59,Female,Rural,High School,Online News,-0.75,Candidate B
+191,77,Male,Urban,Bachelor’s,Newspaper,-0.43,Candidate B
+192,30,Male,Urban,Bachelor’s,Online News,0.06,Candidate A
+193,68,Female,Rural,PhD,Radio,0.02,Candidate A
+194,49,Male,Urban,Diploma,Newspaper,0.64,Candidate A
+195,56,Male,Rural,Bachelor’s,Social Media,-0.19,Candidate A
+196,66,Female,Rural,Diploma,Newspaper,-0.03,Candidate B
+197,69,Female,Urban,Master’s,Online News,-0.97,Candidate B
+198,78,Male,Rural,High School,TV,-0.18,Candidate B
+199,49,Female,Rural,PhD,Newspaper,0.3,Candidate A
+200,21,Male,Urban,Diploma,Social Media,-0.97,Candidate B
+201,47,Male,Rural,Bachelor’s,Radio,-0.44,Candidate A
+202,54,Male,Rural,Diploma,TV,-0.58,Candidate B
+203,40,Female,Rural,Bachelor’s,Radio,-0.92,Candidate A
+204,56,Male,Rural,Diploma,Newspaper,-0.04,Candidate A
+205,62,Male,Urban,Bachelor’s,Online News,-0.64,Candidate B
+206,32,Male,Urban,Master’s,Online News,0.49,Candidate B
+207,60,Female,Urban,Bachelor’s,Social Media,0.7,Candidate A
+208,46,Female,Rural,Bachelor’s,Online News,0.09,Candidate A
+209,53,Female,Rural,High School,TV,0.96,Candidate A
+210,30,Female,Urban,Bachelor’s,Online News,-0.1,Candidate B
+211,49,Female,Rural,High School,Social Media,0.03,Candidate B
+212,24,Male,Rural,PhD,Newspaper,0.98,Candidate A
+213,76,Female,Rural,High School,Newspaper,-0.54,Candidate A
+214,68,Female,Rural,Master’s,Online News,0.89,Candidate B
+215,39,Female,Urban,High School,Radio,-0.91,Candidate A
+216,45,Male,Urban,PhD,Newspaper,-0.11,Candidate A
+217,19,Female,Urban,Master’s,Online News,-0.86,Candidate B
+218,59,Female,Rural,Diploma,Social Media,0.46,Candidate A
+219,62,Male,Urban,Diploma,Online News,0.22,Candidate B
+220,79,Female,Urban,High School,Newspaper,0.41,Candidate B
+221,74,Male,Rural,High School,Social Media,-0.25,Candidate A
+222,70,Male,Rural,PhD,Online News,-0.26,Candidate A
+223,23,Male,Urban,PhD,TV,-0.91,Candidate B
+224,45,Male,Urban,Bachelor’s,Social Media,-0.3,Candidate B
+225,45,Male,Urban,PhD,TV,0.86,Candidate A
+226,61,Female,Urban,Bachelor’s,Radio,-0.24,Candidate B
+227,61,Male,Rural,Master’s,Social Media,0.66,Candidate A
+228,37,Male,Urban,High School,TV,0.68,Candidate A
+229,47,Female,Urban,Master’s,Newspaper,-0.25,Candidate B
+230,79,Male,Rural,PhD,Newspaper,0.26,Candidate B
+231,28,Female,Urban,Master’s,Radio,-0.81,Candidate A
+232,75,Female,Rural,Master’s,Social Media,-0.79,Candidate B
+233,72,Female,Rural,Master’s,Social Media,-0.9,Candidate B
+234,45,Male,Rural,PhD,Social Media,0.16,Candidate A
+235,42,Male,Urban,Master’s,Radio,-0.15,Candidate A
+236,56,Male,Urban,Bachelor’s,Social Media,0.1,Candidate B
+237,79,Female,Rural,PhD,Newspaper,0.04,Candidate A
+238,50,Male,Urban,Master’s,TV,-0.3,Candidate A
+239,18,Male,Urban,PhD,Newspaper,0.35,Candidate A
+240,74,Male,Rural,Diploma,Newspaper,0.52,Candidate A
+241,44,Female,Rural,Bachelor’s,TV,-0.97,Candidate A
+242,79,Female,Urban,Master’s,Newspaper,-0.59,Candidate B
+243,74,Male,Rural,Diploma,Radio,0.43,Candidate A
+244,69,Male,Urban,Diploma,TV,-0.23,Candidate B
+245,30,Male,Urban,PhD,Newspaper,0.32,Candidate B
+246,58,Male,Urban,Diploma,Online News,-0.31,Candidate B
+247,20,Female,Urban,Bachelor’s,Newspaper,-0.22,Candidate A
+248,56,Female,Rural,Bachelor’s,Radio,-0.68,Candidate B
+249,23,Female,Rural,High School,Social Media,-0.48,Candidate A
+250,25,Female,Rural,Bachelor’s,Newspaper,0.21,Candidate A
+251,44,Male,Rural,Diploma,Social Media,-0.13,Candidate A
+252,26,Male,Urban,Bachelor’s,Online News,0.55,Candidate B
+253,79,Male,Urban,PhD,Newspaper,0.71,Candidate A
+254,54,Female,Rural,High School,TV,0.08,Candidate A
+255,50,Male,Urban,Diploma,Social Media,0.52,Candidate A
+256,68,Female,Urban,High School,Online News,-0.39,Candidate A
+257,59,Female,Urban,Diploma,TV,-0.17,Candidate B
+258,61,Male,Rural,PhD,TV,0.43,Candidate B
+259,41,Male,Rural,High School,TV,-0.23,Candidate B
+260,32,Male,Rural,Master’s,TV,0.18,Candidate A
+261,76,Female,Urban,Diploma,Newspaper,-0.63,Candidate B
+262,71,Male,Rural,Master’s,Newspaper,0.2,Candidate A
+263,49,Female,Rural,High School,Newspaper,0.72,Candidate A
+264,49,Male,Rural,Master’s,Online News,0.74,Candidate A
+265,41,Female,Rural,Master’s,Online News,0.45,Candidate B
+266,58,Female,Rural,High School,Online News,0.49,Candidate A
+267,69,Male,Rural,PhD,Radio,0.12,Candidate B
+268,66,Female,Urban,Master’s,Online News,0.17,Candidate A
+269,79,Female,Urban,Master’s,Newspaper,-0.73,Candidate B
+270,66,Male,Rural,PhD,Newspaper,-0.11,Candidate A
+271,75,Female,Rural,Master’s,Radio,-0.1,Candidate A
+272,69,Male,Urban,Master’s,Radio,0.92,Candidate A
+273,29,Female,Urban,Master’s,Online News,-0.14,Candidate A
+274,79,Male,Rural,Bachelor’s,Social Media,0.1,Candidate A
+275,56,Male,Rural,PhD,Radio,0.07,Candidate B
+276,19,Female,Rural,Master’s,TV,0.27,Candidate A
+277,20,Female,Rural,PhD,Newspaper,0.5,Candidate B
+278,66,Female,Urban,Diploma,TV,-0.55,Candidate B
+279,54,Female,Rural,Diploma,Newspaper,0.06,Candidate B
+280,66,Female,Rural,Master’s,Newspaper,0.65,Candidate A
+281,73,Male,Rural,PhD,Radio,-0.07,Candidate A
+282,34,Female,Rural,PhD,Radio,-0.44,Candidate A
+283,76,Male,Urban,PhD,TV,0.31,Candidate A
+284,66,Male,Urban,Bachelor’s,Newspaper,0.65,Candidate A
+285,19,Female,Urban,Diploma,TV,-0.87,Candidate B
+286,19,Male,Rural,PhD,Social Media,0.55,Candidate A
+287,45,Male,Rural,PhD,TV,0.64,Candidate A
+288,71,Male,Urban,Bachelor’s,Online News,-0.08,Candidate A
+289,40,Male,Rural,Bachelor’s,TV,0.97,Candidate A
+290,54,Female,Rural,PhD,Online News,0.57,Candidate B
+291,49,Male,Urban,High School,Online News,0.55,Candidate B
+292,50,Female,Urban,PhD,Online News,0.5,Candidate B
+293,18,Female,Urban,PhD,Social Media,-0.7,Candidate B
+294,36,Male,Urban,Bachelor’s,TV,-0.57,Candidate B
+295,79,Female,Rural,Bachelor’s,TV,-0.07,Candidate B
+296,19,Female,Rural,PhD,Social Media,-0.47,Candidate B
+297,70,Female,Urban,PhD,Newspaper,-0.17,Candidate A
+298,61,Male,Rural,PhD,Radio,0.78,Candidate B
+299,43,Female,Urban,Bachelor’s,TV,0.65,Candidate A
+300,49,Female,Urban,PhD,Radio,0.26,Candidate A
+301,23,Female,Rural,PhD,Social Media,0.72,Candidate A
+302,49,Male,Urban,Master’s,Newspaper,0.57,Candidate A
+303,72,Female,Rural,High School,Newspaper,-0.14,Candidate A
+304,21,Male,Rural,Diploma,Newspaper,-0.6,Candidate B
+305,72,Male,Rural,High School,Social Media,0.03,Candidate A
+306,28,Male,Rural,Master’s,Online News,0.47,Candidate B
+307,73,Male,Urban,Diploma,Online News,-0.13,Candidate B
+308,76,Male,Rural,PhD,Radio,0.33,Candidate A
+309,34,Male,Urban,Master’s,Online News,-0.81,Candidate B
+310,55,Female,Urban,PhD,Online News,0.5,Candidate B
+311,41,Male,Urban,Bachelor’s,Newspaper,0.63,Candidate A
+312,22,Female,Urban,Master’s,Newspaper,0.41,Candidate A
+313,69,Female,Rural,Bachelor’s,Radio,0.93,Candidate A
+314,51,Male,Rural,Master’s,TV,0.65,Candidate A
+315,23,Female,Urban,Master’s,Radio,0.81,Candidate B
+316,39,Female,Urban,Bachelor’s,Radio,0.87,Candidate A
+317,28,Female,Rural,Diploma,Social Media,0.6,Candidate A
+318,65,Female,Urban,High School,Social Media,0.35,Candidate A
+319,33,Male,Rural,PhD,Radio,-0.99,Candidate B
+320,50,Female,Urban,Master’s,Radio,-0.07,Candidate A
+321,26,Male,Rural,PhD,Radio,0.14,Candidate B
+322,77,Female,Urban,Bachelor’s,Online News,-0.39,Candidate B
+323,76,Female,Urban,PhD,Social Media,-0.36,Candidate A
+324,23,Male,Rural,Bachelor’s,Radio,0.92,Candidate A
+325,33,Female,Urban,PhD,Newspaper,0.78,Candidate A
+326,46,Female,Urban,High School,Newspaper,0.7,Candidate A
+327,20,Female,Rural,High School,Online News,-0.19,Candidate B
+328,37,Male,Urban,High School,Online News,-0.97,Candidate B
+329,77,Female,Rural,High School,TV,-0.84,Candidate B
+330,76,Male,Rural,High School,TV,-0.38,Candidate A
+331,53,Female,Urban,High School,TV,-0.97,Candidate A
+332,36,Male,Urban,Bachelor’s,Online News,-0.97,Candidate B
+333,43,Male,Urban,Master’s,Online News,0.83,Candidate B
+334,20,Female,Urban,PhD,Online News,0.41,Candidate B
+335,36,Female,Urban,High School,Newspaper,-0.38,Candidate B
+336,37,Male,Urban,Bachelor’s,Online News,-0.73,Candidate B
+337,49,Male,Urban,Bachelor’s,Newspaper,0.02,Candidate B
+338,24,Female,Rural,Bachelor’s,TV,-0.99,Candidate B
+339,69,Male,Urban,Master’s,TV,0.88,Candidate A
+340,58,Female,Rural,PhD,TV,-0.17,Candidate A
+341,50,Female,Urban,Master’s,Radio,-0.2,Candidate B
+342,57,Female,Urban,Diploma,Radio,-0.22,Candidate B
+343,56,Female,Rural,Bachelor’s,Social Media,-0.86,Candidate B
+344,35,Male,Urban,Diploma,Social Media,0.28,Candidate A
+345,57,Female,Urban,High School,Social Media,0.47,Candidate A
+346,18,Male,Rural,High School,Radio,0.35,Candidate B
+347,28,Female,Urban,Master’s,Radio,-0.72,Candidate B
+348,45,Male,Urban,PhD,Social Media,0.16,Candidate A
+349,74,Female,Urban,Diploma,Social Media,0.14,Candidate B
+350,42,Male,Rural,PhD,Online News,0.74,Candidate B
+351,67,Male,Urban,Master’s,Social Media,-0.24,Candidate A
+352,40,Female,Urban,High School,Online News,-0.26,Candidate B
+353,48,Female,Urban,PhD,Newspaper,0.24,Candidate A
+354,47,Female,Urban,PhD,Radio,0.27,Candidate A
+355,59,Female,Rural,High School,Social Media,-0.06,Candidate A
+356,52,Male,Rural,Diploma,Radio,-0.11,Candidate A
+357,24,Female,Urban,High School,Radio,-0.01,Candidate B
+358,77,Male,Urban,PhD,Radio,0.72,Candidate A
+359,33,Male,Rural,Diploma,Newspaper,-0.08,Candidate B
+360,43,Female,Rural,Diploma,TV,0.88,Candidate A
+361,65,Male,Urban,High School,Social Media,0.01,Candidate B
+362,74,Male,Rural,PhD,TV,0.9,Candidate A
+363,69,Male,Urban,Master’s,TV,0.67,Candidate A
+364,77,Male,Rural,PhD,TV,-0.28,Candidate B
+365,66,Female,Rural,Bachelor’s,Radio,0.73,Candidate B
+366,19,Female,Rural,Master’s,Online News,-0.78,Candidate B
+367,18,Female,Rural,Diploma,Radio,0.85,Candidate B
+368,65,Female,Urban,Master’s,Radio,0.26,Candidate A
+369,79,Male,Rural,Diploma,TV,-0.89,Candidate A
+370,29,Male,Rural,Diploma,Radio,0.29,Candidate A
+371,22,Female,Urban,Master’s,TV,0.95,Candidate A
+372,54,Female,Rural,Diploma,Online News,-0.86,Candidate B
+373,49,Female,Rural,Diploma,Social Media,0.11,Candidate A
+374,76,Male,Urban,Bachelor’s,TV,0.5,Candidate B
+375,72,Female,Rural,PhD,Online News,0.62,Candidate A
+376,26,Female,Urban,PhD,Social Media,-0.17,Candidate B
+377,58,Female,Urban,Bachelor’s,Newspaper,-0.59,Candidate B
+378,52,Male,Urban,Master’s,TV,-0.92,Candidate A
+379,36,Male,Urban,High School,TV,0.16,Candidate A
+380,65,Male,Rural,High School,Newspaper,-0.09,Candidate A
+381,33,Male,Urban,High School,Newspaper,0.9,Candidate A
+382,20,Male,Rural,Bachelor’s,TV,-0.88,Candidate A
+383,37,Male,Rural,Bachelor’s,Newspaper,0.37,Candidate B
+384,41,Male,Rural,Diploma,Radio,-0.95,Candidate B
+385,71,Male,Rural,High School,Social Media,-0.66,Candidate B
+386,73,Female,Rural,Master’s,Social Media,-0.09,Candidate A
+387,50,Female,Rural,Master’s,Social Media,-0.09,Candidate B
+388,41,Male,Rural,High School,Radio,0.37,Candidate B
+389,69,Male,Rural,High School,Newspaper,0.82,Candidate A
+390,28,Female,Rural,High School,Online News,0.28,Candidate B
+391,66,Male,Rural,Bachelor’s,Newspaper,0.91,Candidate A
+392,25,Male,Urban,Bachelor’s,TV,0.76,Candidate A
+393,53,Male,Urban,Bachelor’s,Social Media,0.17,Candidate A
+394,55,Female,Urban,PhD,Newspaper,0.67,Candidate A
+395,57,Female,Rural,Master’s,Online News,0.29,Candidate B
+396,37,Female,Urban,Master’s,TV,-0.84,Candidate A
+397,79,Female,Urban,Diploma,Radio,0.48,Candidate A
+398,52,Female,Urban,Bachelor’s,Radio,-0.81,Candidate B
+399,65,Male,Rural,PhD,Online News,0.19,Candidate B
+400,79,Female,Rural,PhD,TV,0.41,Candidate A
+401,42,Male,Rural,Master’s,Social Media,-0.87,Candidate B
+402,52,Male,Rural,Bachelor’s,Newspaper,-0.54,Candidate B
+403,42,Female,Urban,Diploma,TV,0.83,Candidate A
+404,46,Female,Urban,Bachelor’s,Radio,0.23,Candidate B
+405,35,Male,Urban,High School,Online News,-0.51,Candidate B
+406,63,Male,Urban,Bachelor’s,Online News,0.38,Candidate A
+407,35,Male,Rural,High School,Newspaper,0.19,Candidate A
+408,19,Female,Rural,High School,Online News,0.0,Candidate A
+409,71,Female,Rural,Diploma,Online News,0.95,Candidate A
+410,52,Female,Urban,Master’s,TV,0.37,Candidate B
+411,33,Female,Rural,Bachelor’s,Social Media,-0.25,Candidate B
+412,78,Female,Rural,High School,Newspaper,0.6,Candidate A
+413,58,Male,Urban,Bachelor’s,TV,0.77,Candidate A
+414,53,Female,Urban,Master’s,Social Media,-0.75,Candidate B
+415,50,Male,Rural,Master’s,TV,-0.6,Candidate A
+416,21,Male,Rural,PhD,TV,-0.57,Candidate A
+417,50,Male,Rural,Master’s,Online News,0.38,Candidate A
+418,31,Female,Rural,Diploma,Social Media,0.21,Candidate B
+419,38,Female,Rural,High School,Newspaper,0.24,Candidate A
+420,65,Female,Rural,PhD,Newspaper,0.88,Candidate A
+421,37,Male,Urban,Diploma,Social Media,0.55,Candidate B
+422,73,Male,Urban,Bachelor’s,Online News,-0.74,Candidate B
+423,25,Male,Urban,High School,Radio,-0.3,Candidate A
+424,24,Male,Rural,Master’s,TV,-0.13,Candidate A
+425,20,Male,Urban,High School,Online News,-0.21,Candidate A
+426,34,Male,Rural,Bachelor’s,Social Media,0.34,Candidate B
+427,50,Female,Rural,PhD,TV,0.78,Candidate A
+428,65,Female,Urban,PhD,Newspaper,-0.39,Candidate B
+429,29,Female,Rural,PhD,Radio,0.1,Candidate B
+430,76,Female,Rural,Master’s,Newspaper,0.58,Candidate A
+431,68,Male,Urban,Diploma,Social Media,-0.17,Candidate A
+432,39,Male,Urban,Diploma,TV,-0.66,Candidate B
+433,72,Female,Urban,High School,Social Media,-0.05,Candidate B
+434,39,Male,Rural,Master’s,TV,-0.89,Candidate A
+435,63,Female,Urban,PhD,Online News,0.88,Candidate A
+436,47,Female,Urban,PhD,Radio,-0.85,Candidate B
+437,55,Female,Rural,Bachelor’s,Online News,-0.12,Candidate B
+438,55,Male,Urban,Bachelor’s,Online News,0.06,Candidate B
+439,62,Female,Urban,PhD,Social Media,0.97,Candidate B
+440,68,Female,Urban,PhD,Radio,-0.67,Candidate A
+441,71,Female,Rural,Master’s,TV,-0.77,Candidate A
+442,25,Male,Rural,Diploma,TV,-0.98,Candidate A
+443,44,Male,Rural,Bachelor’s,Newspaper,-0.69,Candidate B
+444,44,Female,Rural,Diploma,TV,-0.59,Candidate B
+445,51,Male,Urban,Master’s,Social Media,0.26,Candidate A
+446,38,Male,Rural,PhD,Online News,-0.56,Candidate B
+447,47,Male,Rural,Diploma,Online News,-0.96,Candidate B
+448,50,Male,Urban,PhD,Online News,0.65,Candidate A
+449,45,Male,Urban,PhD,Radio,-0.27,Candidate B
+450,64,Male,Urban,High School,TV,-0.29,Candidate B
+451,50,Male,Rural,Diploma,Social Media,-0.4,Candidate A
+452,22,Male,Rural,Diploma,Radio,0.95,Candidate A
+453,77,Male,Rural,PhD,Newspaper,-0.66,Candidate A
+454,78,Male,Urban,Master’s,Social Media,0.8,Candidate B
+455,65,Female,Urban,High School,Social Media,0.55,Candidate B
+456,36,Female,Rural,PhD,Social Media,-0.85,Candidate B
+457,21,Male,Urban,Bachelor’s,Online News,0.97,Candidate B
+458,52,Female,Urban,Bachelor’s,Social Media,-0.46,Candidate B
+459,66,Female,Urban,High School,TV,-0.8,Candidate B
+460,34,Male,Rural,Master’s,Social Media,0.66,Candidate B
+461,61,Male,Urban,PhD,Online News,0.41,Candidate A
+462,45,Male,Urban,Diploma,Social Media,0.23,Candidate A
+463,47,Female,Rural,High School,Newspaper,-0.69,Candidate B
+464,46,Female,Rural,Master’s,Newspaper,-0.04,Candidate A
+465,63,Male,Urban,Diploma,Online News,0.56,Candidate B
+466,70,Male,Urban,Bachelor’s,TV,-0.39,Candidate A
+467,23,Male,Rural,Bachelor’s,TV,-0.38,Candidate B
+468,52,Female,Rural,Diploma,Radio,-0.99,Candidate A
+469,77,Female,Urban,High School,Online News,-0.65,Candidate B
+470,58,Female,Urban,Bachelor’s,Social Media,0.75,Candidate A
+471,54,Female,Urban,PhD,Online News,-0.12,Candidate B
+472,41,Male,Urban,Diploma,Radio,0.97,Candidate B
+473,46,Male,Rural,Diploma,Online News,-0.21,Candidate A
+474,66,Male,Urban,Bachelor’s,Online News,0.43,Candidate A
+475,63,Male,Urban,High School,Radio,-0.44,Candidate B
+476,70,Female,Rural,PhD,TV,-0.27,Candidate A
+477,48,Female,Urban,High School,Social Media,-0.62,Candidate B
+478,52,Male,Rural,Master’s,Radio,-0.31,Candidate B
+479,77,Male,Urban,Master’s,Newspaper,0.09,Candidate B
+480,50,Female,Urban,Bachelor’s,TV,0.98,Candidate A
+481,69,Male,Rural,Bachelor’s,Newspaper,0.33,Candidate A
+482,78,Female,Rural,Bachelor’s,TV,-0.6,Candidate B
+483,38,Male,Urban,Master’s,Social Media,-0.91,Candidate B
+484,49,Male,Urban,High School,Social Media,-0.75,Candidate B
+485,40,Male,Urban,High School,Online News,0.13,Candidate A
+486,50,Male,Rural,Bachelor’s,Newspaper,0.53,Candidate A
+487,20,Male,Urban,PhD,TV,0.88,Candidate A
+488,35,Male,Rural,High School,Social Media,-0.97,Candidate B
+489,42,Male,Rural,Master’s,Radio,0.05,Candidate A
+490,59,Female,Urban,Diploma,Social Media,-0.06,Candidate B
+491,48,Female,Rural,Diploma,Radio,0.31,Candidate A
+492,71,Female,Urban,Diploma,TV,0.12,Candidate B
+493,75,Female,Urban,PhD,Social Media,0.37,Candidate B
+494,20,Female,Urban,Bachelor’s,Social Media,0.32,Candidate B
+495,57,Male,Urban,Master’s,TV,-0.77,Candidate A
+496,63,Male,Urban,PhD,Social Media,0.6,Candidate B
+497,41,Female,Rural,Master’s,Radio,-0.75,Candidate A
+498,67,Male,Rural,Master’s,Social Media,0.4,Candidate B
+499,49,Female,Urban,Bachelor’s,Newspaper,-0.17,Candidate B
+500,64,Female,Urban,Diploma,Online News,0.03,Candidate B
+501,39,Male,Rural,Bachelor’s,Radio,0.81,Candidate A
+502,40,Male,Rural,PhD,Newspaper,0.78,Candidate A
+503,19,Male,Rural,PhD,TV,0.64,Candidate A
+504,44,Female,Rural,PhD,Radio,0.02,Candidate A
+505,59,Male,Urban,Bachelor’s,Online News,0.47,Candidate B
+506,19,Female,Urban,Master’s,Online News,0.03,Candidate B
+507,43,Female,Rural,Master’s,TV,0.74,Candidate A
+508,34,Female,Urban,High School,TV,-0.19,Candidate A
+509,57,Male,Rural,PhD,Radio,0.94,Candidate A
+510,50,Male,Urban,Master’s,Social Media,0.86,Candidate A
+511,26,Female,Rural,High School,TV,0.48,Candidate B
+512,60,Male,Urban,Master’s,Social Media,-0.44,Candidate A
+513,71,Male,Rural,PhD,Newspaper,-0.74,Candidate B
+514,65,Male,Rural,Diploma,Online News,0.71,Candidate A
+515,56,Female,Urban,PhD,Social Media,-0.67,Candidate B
+516,46,Female,Rural,Bachelor’s,Online News,0.71,Candidate B
+517,59,Male,Urban,Master’s,Social Media,-0.02,Candidate B
+518,72,Female,Urban,Master’s,Newspaper,-0.19,Candidate B
+519,43,Male,Rural,Bachelor’s,TV,0.81,Candidate A
+520,52,Male,Urban,Bachelor’s,Newspaper,0.21,Candidate A
+521,67,Male,Urban,Diploma,TV,0.15,Candidate A
+522,42,Male,Urban,Master’s,TV,0.12,Candidate A
+523,41,Female,Urban,Master’s,Online News,-0.26,Candidate B
+524,30,Female,Urban,Diploma,Newspaper,0.57,Candidate A
+525,77,Female,Rural,High School,Social Media,-0.49,Candidate B
+526,75,Male,Urban,Diploma,Newspaper,0.88,Candidate A
+527,24,Male,Urban,PhD,Online News,0.79,Candidate A
+528,74,Male,Urban,Master’s,TV,-0.33,Candidate B
+529,53,Female,Urban,Bachelor’s,Online News,0.46,Candidate B
+530,62,Male,Urban,PhD,Radio,0.15,Candidate B
+531,37,Female,Rural,Master’s,Radio,-0.32,Candidate A
+532,18,Female,Urban,Diploma,Social Media,0.98,Candidate B
+533,25,Female,Rural,PhD,Online News,-0.95,Candidate B
+534,63,Female,Rural,Master’s,Social Media,-0.49,Candidate A
+535,33,Female,Rural,High School,Social Media,0.04,Candidate A
+536,31,Female,Rural,High School,Radio,0.04,Candidate A
+537,29,Male,Urban,Bachelor’s,Social Media,0.18,Candidate A
+538,68,Male,Rural,Master’s,Radio,0.5,Candidate A
+539,40,Female,Rural,High School,TV,0.25,Candidate B
+540,32,Female,Urban,Diploma,Online News,0.2,Candidate A
+541,45,Male,Urban,Master’s,Social Media,-0.89,Candidate B
+542,51,Female,Urban,Diploma,Radio,-0.25,Candidate A
+543,19,Female,Rural,Diploma,Newspaper,-0.54,Candidate A
+544,49,Male,Urban,High School,Social Media,-0.47,Candidate B
+545,40,Female,Urban,Master’s,TV,0.11,Candidate B
+546,39,Female,Rural,PhD,TV,-0.6,Candidate B
+547,68,Female,Urban,High School,Newspaper,-0.41,Candidate B
+548,42,Male,Urban,High School,Radio,-0.53,Candidate A
+549,75,Male,Urban,Master’s,Social Media,0.9,Candidate A
+550,79,Male,Urban,Master’s,Radio,0.89,Candidate B
+551,78,Female,Rural,Diploma,TV,0.22,Candidate B
+552,39,Female,Urban,Master’s,Radio,0.85,Candidate B
+553,75,Male,Urban,Diploma,TV,0.57,Candidate A
+554,75,Female,Rural,High School,Radio,0.18,Candidate B
+555,39,Female,Urban,Bachelor’s,Newspaper,-0.99,Candidate A
+556,66,Female,Rural,PhD,Online News,0.55,Candidate B
+557,69,Female,Urban,High School,Newspaper,0.4,Candidate B
+558,59,Female,Rural,Master’s,Newspaper,0.23,Candidate B
+559,23,Male,Rural,PhD,Online News,0.52,Candidate B
+560,32,Female,Rural,Bachelor’s,Online News,0.03,Candidate B
+561,71,Male,Rural,Bachelor’s,Social Media,0.41,Candidate B
+562,60,Female,Urban,Diploma,Social Media,0.87,Candidate B
+563,77,Male,Rural,PhD,Newspaper,-0.25,Candidate A
+564,54,Female,Urban,Diploma,Newspaper,0.42,Candidate A
+565,50,Male,Rural,High School,TV,-0.05,Candidate A
+566,25,Female,Rural,PhD,TV,0.35,Candidate A
+567,70,Male,Rural,High School,Social Media,0.53,Candidate A
+568,77,Female,Urban,Diploma,Social Media,-0.91,Candidate B
+569,61,Male,Rural,PhD,TV,0.29,Candidate A
+570,61,Female,Urban,Diploma,TV,-0.55,Candidate B
+571,22,Male,Urban,PhD,Radio,0.34,Candidate B
+572,56,Male,Urban,Diploma,Radio,-0.06,Candidate A
+573,21,Female,Urban,Bachelor’s,TV,0.55,Candidate A
+574,23,Female,Urban,Diploma,Radio,-0.75,Candidate B
+575,62,Male,Urban,Bachelor’s,Online News,0.25,Candidate A
+576,49,Female,Urban,Diploma,Social Media,-0.44,Candidate B
+577,69,Male,Urban,PhD,Social Media,0.71,Candidate B
+578,47,Male,Urban,PhD,TV,0.86,Candidate A
+579,64,Male,Rural,PhD,Newspaper,0.99,Candidate A
+580,52,Female,Rural,Master’s,TV,0.59,Candidate A
+581,72,Male,Rural,High School,Radio,0.51,Candidate B
+582,57,Male,Rural,PhD,Newspaper,-0.57,Candidate B
+583,69,Female,Rural,Bachelor’s,Radio,-0.33,Candidate B
+584,33,Female,Urban,PhD,Online News,-0.07,Candidate B
+585,30,Female,Urban,Master’s,Radio,0.55,Candidate A
+586,67,Female,Urban,Bachelor’s,Online News,0.83,Candidate A
+587,77,Male,Urban,Master’s,Online News,-0.62,Candidate B
+588,59,Male,Urban,Bachelor’s,Radio,0.84,Candidate B
+589,47,Male,Urban,Diploma,Radio,0.39,Candidate A
+590,36,Male,Urban,High School,Online News,0.22,Candidate B
+591,34,Female,Rural,High School,Newspaper,-0.6,Candidate A
+592,73,Male,Rural,Master’s,Online News,-0.89,Candidate B
+593,36,Male,Rural,High School,Social Media,0.14,Candidate B
+594,45,Female,Rural,Master’s,Online News,0.3,Candidate A
+595,75,Male,Urban,Master’s,Newspaper,-0.58,Candidate B
+596,72,Male,Urban,Master’s,Social Media,0.11,Candidate A
+597,43,Male,Urban,High School,TV,0.71,Candidate A
+598,54,Male,Rural,Master’s,TV,0.67,Candidate A
+599,43,Male,Urban,High School,Newspaper,0.85,Candidate A
+600,70,Male,Urban,Master’s,Online News,-0.27,Candidate B
+601,79,Female,Urban,PhD,Radio,-0.36,Candidate A
+602,40,Female,Rural,Master’s,Newspaper,0.5,Candidate B
+603,26,Male,Urban,Bachelor’s,Social Media,-0.14,Candidate B
+604,29,Male,Rural,Master’s,Social Media,-0.82,Candidate B
+605,70,Female,Rural,Diploma,TV,-0.43,Candidate B
+606,18,Male,Rural,Master’s,Social Media,-0.16,Candidate A
+607,75,Male,Rural,Bachelor’s,Newspaper,-0.41,Candidate A
+608,75,Male,Urban,Bachelor’s,Social Media,-0.34,Candidate A
+609,18,Female,Rural,High School,Newspaper,-0.41,Candidate B
+610,64,Male,Rural,PhD,Radio,-0.92,Candidate A
+611,51,Female,Urban,Master’s,TV,0.27,Candidate B
+612,49,Male,Urban,High School,Social Media,0.19,Candidate A
+613,79,Female,Rural,PhD,Newspaper,0.31,Candidate A
+614,71,Female,Urban,Master’s,Online News,-0.62,Candidate B
+615,65,Male,Rural,Diploma,TV,-0.41,Candidate A
+616,42,Female,Rural,Master’s,Radio,0.24,Candidate A
+617,57,Male,Rural,Bachelor’s,Newspaper,0.2,Candidate B
+618,62,Female,Rural,Bachelor’s,Radio,0.01,Candidate A
+619,70,Male,Urban,Diploma,Radio,-0.3,Candidate A
+620,18,Male,Rural,High School,Social Media,0.83,Candidate B
+621,33,Female,Urban,PhD,Social Media,-0.32,Candidate B
+622,78,Male,Urban,Master’s,Newspaper,-0.09,Candidate A
+623,56,Male,Urban,Bachelor’s,Online News,0.36,Candidate A
+624,22,Female,Urban,High School,Newspaper,0.09,Candidate B
+625,39,Male,Rural,Diploma,Online News,-0.31,Candidate B
+626,46,Male,Urban,Bachelor’s,Radio,-0.13,Candidate B
+627,72,Female,Rural,Diploma,TV,0.59,Candidate A
+628,20,Female,Urban,Master’s,Newspaper,-0.44,Candidate A
+629,29,Male,Urban,PhD,Newspaper,-0.72,Candidate A
+630,43,Male,Rural,Bachelor’s,Online News,-0.37,Candidate A
+631,33,Female,Rural,Bachelor’s,Radio,0.7,Candidate B
+632,68,Female,Rural,Master’s,Radio,-0.82,Candidate B
+633,54,Male,Urban,High School,Online News,0.98,Candidate B
+634,39,Female,Urban,PhD,Radio,0.08,Candidate A
+635,74,Male,Rural,Bachelor’s,Social Media,0.97,Candidate B
+636,46,Male,Rural,PhD,TV,0.88,Candidate A
+637,31,Male,Rural,Bachelor’s,Newspaper,-0.09,Candidate A
+638,45,Male,Rural,PhD,TV,-0.6,Candidate B
+639,22,Male,Urban,Diploma,Newspaper,-0.67,Candidate A
+640,64,Female,Rural,Bachelor’s,Social Media,-0.52,Candidate B
+641,66,Female,Rural,PhD,Radio,0.42,Candidate A
+642,47,Female,Rural,High School,Online News,-0.45,Candidate B
+643,63,Female,Rural,Diploma,Social Media,-0.32,Candidate A
+644,79,Male,Urban,Diploma,TV,-0.1,Candidate B
+645,69,Male,Rural,High School,Online News,0.83,Candidate A
+646,22,Male,Urban,PhD,Radio,-0.62,Candidate B
+647,29,Male,Rural,Master’s,Social Media,-0.99,Candidate B
+648,33,Female,Rural,High School,Online News,-0.88,Candidate B
+649,43,Male,Urban,PhD,Social Media,0.81,Candidate B
+650,43,Male,Rural,High School,Social Media,0.3,Candidate A
+651,65,Female,Urban,High School,Radio,-0.45,Candidate B
+652,38,Female,Urban,Bachelor’s,Newspaper,-0.65,Candidate A
+653,56,Female,Rural,PhD,Online News,-0.41,Candidate B
+654,53,Female,Urban,Master’s,Radio,-0.77,Candidate B
+655,50,Male,Urban,Bachelor’s,Social Media,0.88,Candidate B
+656,79,Male,Urban,High School,Radio,0.57,Candidate B
+657,47,Female,Urban,High School,Newspaper,-0.08,Candidate A
+658,54,Male,Urban,High School,Online News,0.73,Candidate B
+659,40,Male,Urban,PhD,Newspaper,-0.5,Candidate B
+660,75,Male,Urban,PhD,TV,0.43,Candidate A
+661,27,Female,Urban,Bachelor’s,Online News,0.71,Candidate A
+662,71,Male,Rural,Master’s,Newspaper,-0.29,Candidate A
+663,22,Female,Rural,Bachelor’s,Social Media,0.51,Candidate A
+664,53,Male,Urban,Diploma,Online News,-0.41,Candidate A
+665,51,Male,Rural,High School,Online News,-0.4,Candidate A
+666,69,Male,Urban,High School,Radio,-0.79,Candidate B
+667,48,Female,Urban,High School,Social Media,-0.12,Candidate A
+668,27,Male,Rural,Bachelor’s,TV,0.46,Candidate B
+669,75,Female,Urban,Bachelor’s,Newspaper,0.88,Candidate A
+670,36,Female,Urban,High School,Radio,0.21,Candidate A
+671,75,Female,Urban,Bachelor’s,Newspaper,0.73,Candidate A
+672,49,Male,Urban,PhD,TV,0.64,Candidate A
+673,18,Male,Rural,PhD,TV,-0.65,Candidate B
+674,73,Male,Urban,Bachelor’s,Online News,-0.03,Candidate B
+675,22,Male,Urban,High School,TV,-0.77,Candidate B
+676,62,Female,Urban,Bachelor’s,Newspaper,0.36,Candidate A
+677,21,Female,Rural,Bachelor’s,Social Media,0.9,Candidate A
+678,33,Female,Urban,Bachelor’s,Social Media,-0.73,Candidate B
+679,41,Male,Rural,Diploma,Online News,0.47,Candidate A
+680,33,Female,Rural,PhD,Newspaper,0.26,Candidate A
+681,72,Male,Urban,Master’s,Newspaper,0.17,Candidate B
+682,19,Female,Urban,Master’s,TV,-0.22,Candidate A
+683,66,Male,Rural,Diploma,Newspaper,-0.29,Candidate B
+684,45,Male,Urban,Bachelor’s,Radio,-0.91,Candidate B
+685,49,Female,Rural,Diploma,TV,-0.56,Candidate A
+686,44,Female,Rural,Diploma,Radio,-0.97,Candidate A
+687,37,Female,Urban,High School,Online News,0.16,Candidate A
+688,41,Female,Urban,PhD,Social Media,-0.79,Candidate B
+689,29,Male,Rural,Master’s,Online News,0.75,Candidate B
+690,67,Female,Rural,Bachelor’s,Social Media,0.05,Candidate A
+691,52,Female,Rural,Master’s,Online News,0.4,Candidate B
+692,77,Female,Rural,Master’s,Newspaper,-0.18,Candidate A
+693,50,Male,Urban,PhD,Radio,0.12,Candidate B
+694,50,Male,Urban,Master’s,Social Media,0.89,Candidate A
+695,78,Female,Urban,Master’s,TV,-0.83,Candidate A
+696,68,Male,Urban,Diploma,Radio,-0.49,Candidate B
+697,60,Female,Urban,PhD,TV,0.56,Candidate A
+698,54,Male,Rural,High School,Radio,-0.8,Candidate A
+699,29,Male,Urban,Bachelor’s,Radio,-0.85,Candidate A
+700,20,Male,Urban,Master’s,Online News,-0.28,Candidate A
+701,18,Male,Urban,Bachelor’s,Social Media,-0.82,Candidate B
+702,50,Female,Urban,High School,Social Media,0.17,Candidate A
+703,57,Female,Urban,Bachelor’s,Radio,-0.55,Candidate A
+704,27,Female,Rural,High School,Newspaper,0.79,Candidate A
+705,60,Male,Rural,Diploma,Newspaper,0.57,Candidate A
+706,61,Female,Rural,Master’s,TV,0.4,Candidate A
+707,46,Female,Urban,High School,TV,0.23,Candidate A
+708,30,Female,Rural,Bachelor’s,Online News,0.73,Candidate B
+709,29,Male,Rural,Master’s,Radio,-0.55,Candidate B
+710,48,Male,Urban,Diploma,TV,0.75,Candidate A
+711,63,Male,Urban,Master’s,TV,0.58,Candidate A
+712,19,Female,Urban,High School,Radio,0.5,Candidate A
+713,78,Female,Rural,Diploma,Online News,0.12,Candidate A
+714,68,Female,Rural,Bachelor’s,TV,-0.51,Candidate A
+715,67,Male,Urban,Diploma,Online News,-0.15,Candidate B
+716,52,Male,Urban,Diploma,Social Media,0.59,Candidate B
+717,40,Female,Rural,PhD,Online News,-0.94,Candidate B
+718,34,Male,Rural,Diploma,Newspaper,0.56,Candidate A
+719,43,Male,Urban,Diploma,Newspaper,-0.52,Candidate A
+720,25,Male,Urban,Master’s,Online News,-0.71,Candidate B
+721,46,Male,Rural,Bachelor’s,Newspaper,-0.77,Candidate B
+722,43,Female,Urban,Master’s,Social Media,-0.95,Candidate B
+723,27,Male,Rural,Master’s,Radio,0.05,Candidate A
+724,43,Male,Rural,High School,Newspaper,-0.56,Candidate A
+725,79,Male,Rural,Master’s,Newspaper,0.98,Candidate A
+726,51,Male,Rural,PhD,Online News,0.15,Candidate A
+727,68,Female,Urban,PhD,Social Media,-0.72,Candidate B
+728,58,Female,Urban,High School,Radio,0.38,Candidate A
+729,24,Male,Rural,Bachelor’s,Online News,0.8,Candidate B
+730,21,Male,Rural,Bachelor’s,Online News,0.49,Candidate B
+731,75,Male,Rural,Master’s,Social Media,-0.85,Candidate B
+732,70,Male,Rural,Master’s,Radio,0.79,Candidate A
+733,67,Male,Rural,Master’s,Social Media,0.59,Candidate B
+734,62,Male,Urban,Bachelor’s,Radio,-0.68,Candidate B
+735,28,Female,Urban,Diploma,Social Media,-0.9,Candidate B
+736,46,Male,Urban,PhD,Online News,0.11,Candidate A
+737,73,Female,Urban,Diploma,Online News,-0.69,Candidate B
+738,53,Female,Rural,Diploma,TV,0.67,Candidate A
+739,42,Male,Rural,Bachelor’s,Newspaper,-0.28,Candidate B
+740,38,Female,Rural,Diploma,Social Media,0.83,Candidate A
+741,78,Female,Rural,High School,TV,0.13,Candidate A
+742,74,Female,Rural,Master’s,Newspaper,-0.63,Candidate A
+743,53,Female,Urban,High School,Social Media,-0.72,Candidate B
+744,27,Female,Rural,PhD,Radio,0.15,Candidate A
+745,54,Female,Urban,Master’s,Newspaper,0.52,Candidate A
+746,26,Male,Urban,Diploma,Online News,0.56,Candidate B
+747,41,Female,Urban,PhD,TV,-0.45,Candidate A
+748,52,Female,Urban,Master’s,Newspaper,-0.59,Candidate B
+749,66,Female,Rural,Diploma,Newspaper,-0.97,Candidate A
+750,52,Male,Urban,High School,Online News,0.36,Candidate A
+751,65,Female,Urban,Master’s,Social Media,-0.85,Candidate B
+752,53,Male,Urban,Diploma,Radio,-0.16,Candidate B
+753,35,Female,Rural,High School,Online News,0.2,Candidate A
+754,66,Male,Rural,PhD,Radio,0.87,Candidate B
+755,56,Male,Rural,PhD,Social Media,-0.38,Candidate B
+756,49,Female,Urban,PhD,Newspaper,-0.5,Candidate A
+757,41,Female,Urban,PhD,Radio,0.31,Candidate A
+758,40,Male,Rural,Bachelor’s,TV,0.24,Candidate A
+759,79,Female,Urban,Master’s,TV,-0.34,Candidate A
+760,49,Male,Rural,Master’s,Online News,0.86,Candidate A
+761,54,Male,Rural,Bachelor’s,Social Media,0.69,Candidate A
+762,29,Male,Urban,Diploma,Online News,-0.55,Candidate B
+763,66,Male,Urban,Diploma,Online News,-0.52,Candidate B
+764,72,Male,Urban,PhD,Online News,0.02,Candidate B
+765,30,Female,Urban,High School,TV,0.55,Candidate A
+766,40,Male,Rural,Diploma,TV,-0.91,Candidate B
+767,42,Male,Rural,High School,Online News,0.39,Candidate A
+768,52,Female,Rural,Master’s,TV,0.3,Candidate B
+769,58,Male,Rural,High School,Social Media,-0.54,Candidate B
+770,47,Female,Rural,Master’s,Online News,0.36,Candidate B
+771,34,Female,Urban,Bachelor’s,TV,0.88,Candidate A
+772,66,Female,Rural,Bachelor’s,Radio,-0.91,Candidate A
+773,79,Male,Rural,PhD,Online News,-0.36,Candidate A
+774,37,Male,Rural,Diploma,Online News,-0.12,Candidate B
+775,65,Male,Urban,PhD,Social Media,0.8,Candidate A
+776,42,Female,Urban,Master’s,Newspaper,0.92,Candidate A
+777,39,Male,Urban,PhD,Newspaper,-0.11,Candidate B
+778,30,Female,Urban,High School,Social Media,0.5,Candidate A
+779,76,Male,Rural,Master’s,Social Media,0.06,Candidate B
+780,36,Female,Rural,Bachelor’s,Social Media,0.08,Candidate B
+781,66,Male,Urban,Diploma,Newspaper,-0.44,Candidate B
+782,53,Male,Urban,Master’s,Social Media,-0.57,Candidate B
+783,29,Male,Rural,Master’s,TV,-0.42,Candidate B
+784,78,Female,Rural,High School,Online News,0.11,Candidate A
+785,58,Female,Urban,Diploma,Online News,-0.94,Candidate B
+786,36,Male,Urban,Bachelor’s,Radio,0.81,Candidate A
+787,29,Male,Urban,Master’s,Radio,-0.69,Candidate B
+788,26,Female,Urban,Master’s,Online News,-0.56,Candidate B
+789,24,Female,Rural,High School,TV,0.04,Candidate B
+790,45,Female,Rural,PhD,Newspaper,0.42,Candidate A
+791,31,Male,Rural,Bachelor’s,Newspaper,-0.81,Candidate A
+792,48,Female,Urban,Diploma,TV,-0.36,Candidate B
+793,69,Male,Urban,Master’s,Newspaper,0.94,Candidate A
+794,36,Female,Rural,Master’s,Social Media,-0.48,Candidate B
+795,75,Male,Rural,Bachelor’s,Online News,-0.37,Candidate B
+796,64,Female,Rural,PhD,Online News,0.67,Candidate B
+797,33,Female,Rural,Master’s,TV,-0.9,Candidate B
+798,70,Female,Urban,Bachelor’s,Newspaper,-0.07,Candidate A
+799,22,Female,Rural,High School,Radio,-0.24,Candidate B
+800,52,Female,Rural,PhD,Radio,-0.37,Candidate A
+801,29,Male,Rural,Diploma,Newspaper,-0.43,Candidate A
+802,42,Female,Rural,Master’s,Radio,-0.82,Candidate A
+803,69,Female,Rural,Bachelor’s,TV,-0.37,Candidate B
+804,76,Female,Rural,High School,TV,-0.91,Candidate A
+805,38,Male,Rural,Diploma,Newspaper,0.56,Candidate A
+806,53,Female,Urban,Bachelor’s,Radio,-0.2,Candidate A
+807,70,Male,Urban,Bachelor’s,TV,-0.11,Candidate A
+808,40,Female,Urban,Diploma,TV,0.79,Candidate A
+809,33,Female,Urban,High School,Social Media,0.32,Candidate A
+810,74,Male,Rural,High School,Social Media,-0.98,Candidate B
+811,56,Female,Urban,PhD,TV,0.89,Candidate A
+812,62,Male,Urban,Master’s,Newspaper,-0.53,Candidate B
+813,70,Male,Rural,Diploma,Online News,-0.78,Candidate B
+814,59,Female,Rural,Diploma,Online News,0.54,Candidate B
+815,75,Male,Urban,Diploma,TV,0.0,Candidate A
+816,56,Female,Urban,High School,TV,-0.13,Candidate A
+817,31,Female,Rural,Master’s,TV,-0.5,Candidate B
+818,48,Male,Urban,PhD,Newspaper,0.09,Candidate B
+819,75,Male,Rural,Bachelor’s,Social Media,-0.45,Candidate B
+820,22,Male,Rural,Bachelor’s,TV,0.8,Candidate A
+821,52,Male,Rural,Diploma,TV,-0.57,Candidate A
+822,40,Female,Rural,Master’s,Radio,0.77,Candidate B
+823,46,Female,Urban,High School,Newspaper,0.12,Candidate A
+824,60,Male,Rural,Master’s,TV,0.66,Candidate A
+825,28,Female,Rural,Master’s,Radio,0.43,Candidate A
+826,35,Female,Urban,High School,Online News,0.39,Candidate B
+827,64,Female,Rural,Diploma,TV,-0.35,Candidate A
+828,29,Female,Urban,Master’s,TV,-0.53,Candidate B
+829,26,Male,Urban,Bachelor’s,Radio,-0.58,Candidate A
+830,27,Male,Urban,High School,Newspaper,0.71,Candidate A
+831,75,Female,Rural,PhD,TV,0.64,Candidate A
+832,61,Male,Urban,Diploma,Online News,-0.12,Candidate B
+833,34,Male,Urban,High School,TV,-0.74,Candidate A
+834,78,Male,Rural,PhD,Online News,-0.24,Candidate A
+835,55,Female,Urban,PhD,Social Media,0.24,Candidate B
+836,24,Female,Urban,Master’s,Social Media,-0.09,Candidate B
+837,63,Female,Urban,Master’s,Online News,0.56,Candidate B
+838,30,Male,Urban,Master’s,Newspaper,1.0,Candidate A
+839,57,Female,Urban,High School,TV,-0.62,Candidate B
+840,59,Female,Rural,High School,TV,-0.08,Candidate A
+841,26,Male,Urban,Diploma,Social Media,-0.14,Candidate B
+842,67,Female,Urban,Master’s,Online News,-0.39,Candidate B
+843,44,Female,Rural,PhD,TV,-0.6,Candidate A
+844,75,Male,Rural,Bachelor’s,TV,-0.87,Candidate B
+845,19,Male,Rural,Diploma,Newspaper,0.77,Candidate A
+846,22,Male,Urban,High School,Radio,-0.16,Candidate B
+847,46,Female,Rural,Diploma,Social Media,-0.01,Candidate A
+848,54,Female,Urban,Diploma,Social Media,0.83,Candidate B
+849,55,Female,Urban,Diploma,Radio,0.55,Candidate B
+850,36,Male,Rural,Diploma,TV,-0.74,Candidate B
+851,25,Male,Rural,Bachelor’s,Newspaper,0.13,Candidate B
+852,65,Female,Urban,Master’s,Newspaper,-0.12,Candidate B
+853,62,Female,Rural,PhD,Social Media,0.59,Candidate B
+854,18,Male,Urban,Diploma,Newspaper,0.45,Candidate A
+855,39,Male,Rural,Diploma,Radio,0.38,Candidate B
+856,69,Male,Rural,Diploma,TV,-0.32,Candidate A
+857,34,Male,Rural,Master’s,Radio,0.61,Candidate A
+858,24,Female,Urban,High School,Online News,-0.9,Candidate B
+859,42,Male,Rural,High School,Social Media,-0.68,Candidate B
+860,62,Female,Urban,Bachelor’s,Newspaper,-0.33,Candidate A
+861,21,Female,Urban,High School,Online News,-0.85,Candidate B
+862,53,Female,Urban,Diploma,Newspaper,-0.53,Candidate A
+863,23,Male,Urban,Diploma,TV,0.66,Candidate A
+864,77,Male,Rural,Diploma,TV,0.9,Candidate A
+865,48,Male,Urban,Bachelor’s,TV,-0.39,Candidate B
+866,36,Male,Urban,Diploma,Newspaper,-0.47,Candidate B
+867,78,Female,Rural,High School,Online News,-0.44,Candidate B
+868,61,Male,Urban,Master’s,TV,-0.44,Candidate A
+869,71,Male,Rural,Master’s,Online News,-0.93,Candidate B
+870,56,Female,Urban,PhD,Newspaper,0.85,Candidate A
+871,44,Male,Rural,High School,Online News,-0.57,Candidate B
+872,27,Female,Urban,Diploma,Newspaper,-0.16,Candidate B
+873,43,Female,Rural,Master’s,Newspaper,-0.98,Candidate B
+874,36,Female,Urban,High School,Social Media,0.72,Candidate B
+875,56,Female,Urban,Master’s,Newspaper,0.46,Candidate A
+876,79,Female,Rural,Diploma,Newspaper,0.89,Candidate A
+877,20,Female,Rural,Master’s,Radio,0.56,Candidate A
+878,62,Female,Rural,PhD,TV,-0.37,Candidate B
+879,30,Female,Rural,PhD,Social Media,-0.5,Candidate A
+880,67,Male,Urban,Master’s,Social Media,0.4,Candidate A
+881,45,Male,Urban,High School,Social Media,-0.27,Candidate B
+882,79,Male,Rural,High School,Radio,0.13,Candidate A
+883,75,Male,Urban,High School,Newspaper,-0.99,Candidate A
+884,37,Female,Rural,Master’s,TV,-0.88,Candidate B
+885,45,Male,Rural,High School,Online News,0.07,Candidate A
+886,25,Female,Urban,Diploma,Newspaper,0.13,Candidate A
+887,78,Male,Urban,PhD,Radio,0.5,Candidate A
+888,58,Male,Urban,Diploma,Newspaper,-0.74,Candidate A
+889,56,Male,Urban,High School,Newspaper,0.03,Candidate A
+890,18,Female,Urban,Diploma,Radio,-0.61,Candidate A
+891,20,Male,Urban,High School,Social Media,-0.81,Candidate B
+892,30,Female,Urban,Master’s,Social Media,-0.18,Candidate A
+893,45,Female,Rural,Diploma,TV,-0.67,Candidate A
+894,79,Male,Rural,Master’s,TV,-0.56,Candidate B
+895,74,Male,Rural,Master’s,Social Media,-0.36,Candidate B
+896,77,Male,Rural,Bachelor’s,Online News,-0.48,Candidate B
+897,66,Female,Rural,High School,Newspaper,-0.82,Candidate B
+898,42,Male,Urban,PhD,Online News,-0.82,Candidate B
+899,73,Female,Rural,High School,Newspaper,-0.61,Candidate A
+900,50,Female,Rural,PhD,Social Media,-0.9,Candidate B
+901,55,Male,Rural,High School,TV,0.25,Candidate B
+902,70,Male,Rural,Master’s,TV,-0.43,Candidate B
+903,23,Female,Rural,Diploma,Online News,-0.44,Candidate A
+904,75,Female,Rural,Diploma,TV,-0.34,Candidate A
+905,61,Female,Rural,Bachelor’s,Social Media,0.33,Candidate A
+906,62,Male,Urban,PhD,Online News,0.74,Candidate A
+907,49,Female,Urban,PhD,Newspaper,0.52,Candidate A
+908,62,Male,Rural,PhD,TV,0.46,Candidate A
+909,78,Female,Urban,Master’s,Radio,-0.03,Candidate B
+910,64,Female,Urban,PhD,TV,0.39,Candidate A
+911,38,Male,Urban,Diploma,Newspaper,0.11,Candidate B
+912,33,Female,Urban,Master’s,Online News,-0.57,Candidate B
+913,71,Male,Rural,High School,Newspaper,-0.58,Candidate B
+914,38,Male,Urban,PhD,Radio,-0.41,Candidate A
+915,28,Female,Urban,PhD,Social Media,0.82,Candidate B
+916,77,Male,Urban,High School,TV,0.09,Candidate B
+917,54,Male,Rural,PhD,Online News,0.47,Candidate A
+918,53,Female,Rural,High School,Social Media,-0.31,Candidate B
+919,52,Male,Rural,Master’s,Newspaper,-0.18,Candidate B
+920,36,Male,Rural,Diploma,Online News,-0.75,Candidate B
+921,37,Male,Rural,High School,Social Media,-0.66,Candidate B
+922,74,Female,Rural,Bachelor’s,Online News,0.65,Candidate B
+923,35,Male,Rural,High School,Radio,0.17,Candidate A
+924,64,Female,Urban,PhD,Radio,-0.32,Candidate A
+925,58,Female,Urban,Master’s,TV,0.61,Candidate A
+926,66,Male,Urban,Master’s,TV,-0.51,Candidate A
+927,31,Male,Rural,High School,Radio,0.95,Candidate B
+928,32,Male,Rural,Diploma,Online News,-0.31,Candidate A
+929,48,Female,Rural,Bachelor’s,Radio,-0.33,Candidate B
+930,18,Male,Rural,Master’s,TV,-0.38,Candidate A
+931,70,Male,Rural,PhD,Radio,-0.76,Candidate B
+932,71,Male,Urban,PhD,Radio,-0.78,Candidate A
+933,71,Male,Urban,Diploma,Online News,0.3,Candidate A
+934,20,Male,Rural,Master’s,Social Media,0.75,Candidate B
+935,33,Female,Rural,High School,TV,0.58,Candidate A
+936,40,Female,Rural,PhD,Online News,-0.72,Candidate B
+937,74,Male,Rural,Diploma,Radio,0.09,Candidate A
+938,28,Male,Urban,Master’s,Radio,-0.79,Candidate B
+939,29,Male,Rural,Master’s,Social Media,-0.91,Candidate B
+940,27,Male,Rural,Master’s,TV,0.31,Candidate A
+941,49,Female,Rural,Master’s,TV,0.07,Candidate A
+942,33,Male,Rural,Master’s,Newspaper,-0.84,Candidate B
+943,25,Female,Urban,PhD,TV,-0.93,Candidate B
+944,55,Female,Rural,Diploma,Social Media,0.98,Candidate B
+945,29,Male,Rural,Master’s,Newspaper,-0.94,Candidate A
+946,41,Female,Urban,Bachelor’s,Newspaper,-0.11,Candidate B
+947,45,Female,Urban,Bachelor’s,Radio,0.01,Candidate A
+948,70,Female,Urban,Diploma,Radio,-0.77,Candidate B
+949,25,Female,Rural,High School,TV,-0.66,Candidate B
+950,75,Male,Rural,High School,Newspaper,-0.3,Candidate B
+951,45,Male,Urban,High School,Radio,0.52,Candidate B
+952,53,Female,Urban,Bachelor’s,Social Media,0.01,Candidate B
+953,43,Male,Urban,High School,Radio,0.28,Candidate B
+954,25,Male,Urban,PhD,Radio,0.97,Candidate A
+955,75,Male,Urban,Master’s,Newspaper,0.54,Candidate A
+956,77,Male,Urban,Bachelor’s,Newspaper,-0.13,Candidate B
+957,67,Male,Rural,Diploma,Online News,-0.11,Candidate A
+958,45,Female,Rural,Diploma,Social Media,0.24,Candidate B
+959,45,Male,Rural,Master’s,Newspaper,0.33,Candidate B
+960,54,Male,Urban,Bachelor’s,TV,0.0,Candidate B
+961,58,Male,Urban,High School,Social Media,0.29,Candidate A
+962,53,Male,Urban,High School,Social Media,-0.95,Candidate B
+963,44,Female,Urban,PhD,Newspaper,-0.14,Candidate A
+964,71,Female,Urban,PhD,Social Media,-0.44,Candidate B
+965,34,Female,Urban,High School,Newspaper,-0.74,Candidate A
+966,26,Female,Rural,Diploma,Radio,-0.8,Candidate B
+967,50,Male,Rural,Diploma,Online News,0.21,Candidate B
+968,70,Female,Urban,PhD,Radio,0.05,Candidate A
+969,37,Male,Rural,Master’s,Newspaper,-0.49,Candidate A
+970,30,Male,Urban,High School,Newspaper,-0.06,Candidate A
+971,45,Male,Rural,PhD,Radio,-0.02,Candidate A
+972,65,Male,Urban,PhD,TV,-0.61,Candidate B
+973,46,Male,Urban,High School,TV,0.3,Candidate A
+974,30,Female,Rural,High School,TV,0.56,Candidate A
+975,63,Female,Rural,Diploma,Newspaper,0.58,Candidate A
+976,52,Female,Urban,Master’s,Social Media,0.2,Candidate A
+977,78,Female,Urban,Master’s,Newspaper,0.02,Candidate B
+978,23,Male,Rural,High School,Social Media,-0.88,Candidate B
+979,35,Female,Rural,Bachelor’s,Radio,-0.42,Candidate A
+980,68,Male,Urban,PhD,Online News,-0.81,Candidate B
+981,22,Female,Rural,PhD,Social Media,0.93,Candidate A
+982,64,Male,Urban,High School,TV,-0.73,Candidate A
+983,42,Male,Urban,Bachelor’s,Newspaper,-0.7,Candidate A
+984,19,Female,Urban,Diploma,Radio,0.78,Candidate B
+985,27,Male,Urban,High School,TV,0.89,Candidate A
+986,73,Male,Rural,High School,Radio,0.53,Candidate B
+987,47,Female,Rural,PhD,Online News,-0.99,Candidate B
+988,67,Male,Rural,High School,Newspaper,-1.0,Candidate A
+989,76,Female,Rural,High School,Newspaper,-0.24,Candidate A
+990,62,Female,Rural,High School,Online News,-0.71,Candidate B
+991,22,Female,Rural,PhD,Newspaper,-0.96,Candidate B
+992,72,Male,Rural,Diploma,Social Media,-0.07,Candidate A
+993,73,Male,Urban,Diploma,Radio,0.89,Candidate A
+994,50,Male,Rural,High School,TV,-0.35,Candidate A
+995,71,Female,Rural,PhD,Online News,0.32,Candidate A
+996,18,Male,Urban,Diploma,Social Media,0.3,Candidate A
+997,35,Female,Rural,Diploma,TV,-0.5,Candidate A
+998,49,Female,Rural,Diploma,TV,0.3,Candidate A
+999,64,Male,Urban,PhD,Online News,-0.58,Candidate B
+1000,66,Female,Rural,PhD,Social Media,-0.76,Candidate B
