@@ -1,0 +1,6 @@
+ * Serving Flask app 'app'
+ * Debug mode: on
+Warning: Model not found. Training a new model...
+Model trained with features: ['Age', 'Gender', 'Location Type', 'Education', 'Media Source', 'Sentiment Score']
+Warning: Model not found. Training a new model...
+Model trained with features: ['Age', 'Gender', 'Location Type', 'Education', 'Media Source', 'Sentiment Score']

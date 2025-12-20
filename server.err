@@ -1,0 +1,560 @@
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 483-250-242
+127.0.0.1 - - [18/Dec/2025 02:57:06] "GET /dashboard HTTP/1.1" 302 -
+127.0.0.1 - - [18/Dec/2025 02:57:08] "GET /login?next=/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 02:57:09] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 02:57:23] "POST /login HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 02:57:24] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 02:57:29] "POST /login HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 02:57:29] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 02:57:32] "POST /login HTTP/1.1" 302 -
+C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\app.py:55: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+  return User.query.get(int(user_id))
+127.0.0.1 - - [18/Dec/2025 02:57:32] "GET /dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 02:57:32] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 02:57:45] "POST /login HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 02:57:45] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 02:58:02] "POST /login HTTP/1.1" 302 -
+127.0.0.1 - - [18/Dec/2025 02:58:03] "GET /dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 02:58:03] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 02:58:14] "GET /admin HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 02:58:15] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 02:58:20] "GET /admin/users HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 02:58:20] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 02:58:29] "POST /admin/user/2/promote HTTP/1.1" 302 -
+127.0.0.1 - - [18/Dec/2025 02:58:29] "GET /admin/users HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 02:58:29] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 03:01:16] "GET /admin HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:01:17] "GET /dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:01:20] "GET /predict HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:01:20] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 03:03:47] "GET /predict HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:03:47] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 03:04:13] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:04:14] "GET /static/css/main.css HTTP/1.1" 304 -
+ * Detected change in 'C:\\Users\\USER\\felix github projects\\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\\app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 483-250-242
+ * Detected change in 'C:\\Users\\USER\\felix github projects\\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\\app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 483-250-242
+C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\app.py:55: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+  return User.query.get(int(user_id))
+127.0.0.1 - - [18/Dec/2025 03:07:13] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:07:13] "GET /static/css/main.css HTTP/1.1" 304 -
+C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\app.py:55: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+  return User.query.get(int(user_id))
+127.0.0.1 - - [18/Dec/2025 03:07:20] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:07:21] "GET /static/css/main.css HTTP/1.1" 304 -
+C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\app.py:55: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+  return User.query.get(int(user_id))
+127.0.0.1 - - [18/Dec/2025 03:07:29] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:07:29] "GET /static/css/main.css HTTP/1.1" 304 -
+ * Detected change in 'C:\\Users\\USER\\felix github projects\\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\\app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 483-250-242
+ * Detected change in 'C:\\Users\\USER\\felix github projects\\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\\app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 483-250-242
+C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\app.py:55: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+  return User.query.get(int(user_id))
+127.0.0.1 - - [18/Dec/2025 03:09:47] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:09:48] "GET /static/css/main.css HTTP/1.1" 304 -
+C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\app.py:55: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+  return User.query.get(int(user_id))
+127.0.0.1 - - [18/Dec/2025 03:10:23] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:10:23] "GET /static/css/main.css HTTP/1.1" 304 -
+ * Detected change in 'C:\\Users\\USER\\felix github projects\\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\\app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 483-250-242
+ * Detected change in 'C:\\Users\\USER\\felix github projects\\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\\app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 483-250-242
+ * Detected change in 'C:\\Users\\USER\\felix github projects\\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\\app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 483-250-242
+C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\app.py:55: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+  return User.query.get(int(user_id))
+127.0.0.1 - - [18/Dec/2025 03:13:05] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:13:05] "GET /static/css/main.css HTTP/1.1" 304 -
+ * Detected change in 'C:\\Users\\USER\\felix github projects\\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\\app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 483-250-242
+ * Detected change in 'C:\\Users\\USER\\felix github projects\\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\\app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 483-250-242
+C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\app.py:55: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+  return User.query.get(int(user_id))
+127.0.0.1 - - [18/Dec/2025 03:14:36] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:14:36] "GET /static/css/main.css HTTP/1.1" 304 -
+C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\app.py:55: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+  return User.query.get(int(user_id))
+127.0.0.1 - - [18/Dec/2025 03:14:41] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:14:42] "GET /static/css/main.css HTTP/1.1" 304 -
+C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\app.py:55: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+  return User.query.get(int(user_id))
+127.0.0.1 - - [18/Dec/2025 03:15:01] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:15:01] "GET /static/css/main.css HTTP/1.1" 304 -
+ * Detected change in 'C:\\Users\\USER\\felix github projects\\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\\app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 483-250-242
+ * Detected change in 'C:\\Users\\USER\\felix github projects\\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\\app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 483-250-242
+C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\app.py:55: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+  return User.query.get(int(user_id))
+127.0.0.1 - - [18/Dec/2025 03:15:51] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:15:51] "GET /static/css/main.css HTTP/1.1" 304 -
+C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\app.py:55: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+  return User.query.get(int(user_id))
+127.0.0.1 - - [18/Dec/2025 03:16:27] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:16:28] "GET /static/css/main.css HTTP/1.1" 304 -
+ * Detected change in 'C:\\Users\\USER\\felix github projects\\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\\app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 483-250-242
+C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\app.py:55: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+  return User.query.get(int(user_id))
+127.0.0.1 - - [18/Dec/2025 03:19:42] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:19:42] "GET /static/css/main.css HTTP/1.1" 304 -
+ * Detected change in 'C:\\Users\\USER\\felix github projects\\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\\app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 483-250-242
+ * Detected change in 'C:\\Users\\USER\\felix github projects\\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\\app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 483-250-242
+ * Detected change in 'C:\\Users\\USER\\felix github projects\\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\\app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 483-250-242
+C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\app.py:56: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+  return User.query.get(int(user_id))
+127.0.0.1 - - [18/Dec/2025 03:22:19] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:22:19] "GET /static/css/main.css HTTP/1.1" 304 -
+C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\app.py:56: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+  return User.query.get(int(user_id))
+127.0.0.1 - - [18/Dec/2025 03:22:31] "GET /admin HTTP/1.1" 500 -
+Traceback (most recent call last):
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\app.py", line 1536, in __call__
+    return self.wsgi_app(environ, start_response)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\app.py", line 1514, in wsgi_app
+    response = self.handle_exception(e)
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask_login\utils.py", line 290, in decorated_view
+    return current_app.ensure_sync(func)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\app.py", line 205, in decorated_function
+    return f(*args, **kwargs)
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\app.py", line 213, in admin_index
+    return render_template('admin.html')
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\templating.py", line 150, in render_template
+    return _render(app, template, context)
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\templating.py", line 131, in _render
+    rv = template.render(context)
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\templates\admin.html", line 53, in top-level template code
+    <a href="{{ url_for('admin') }}" class="btn btn-secondary">Cancel</a>
+    ^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\app.py", line 1121, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\app.py", line 1110, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+    
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\werkzeug\routing\map.py", line 924, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'admin'. Did you mean 'admin_logs' instead?
+127.0.0.1 - - [18/Dec/2025 03:22:31] "GET /admin?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:22:31] "GET /admin?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:22:31] "GET /admin?__debugger__=yes&cmd=resource&f=console.png&s=H3y6k4H2QEfsFxpxaxiU HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:22:32] "GET /admin?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+ * Detected change in 'C:\\Users\\USER\\felix github projects\\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\\app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 483-250-242
+ * Detected change in 'C:\\Users\\USER\\felix github projects\\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\\app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 483-250-242
+ * Detected change in 'C:\\Users\\USER\\felix github projects\\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\\app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 483-250-242
+ * Detected change in 'C:\\Users\\USER\\felix github projects\\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\\app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 483-250-242
+C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\app.py:56: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+  return User.query.get(int(user_id))
+127.0.0.1 - - [18/Dec/2025 03:23:53] "GET /admin HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:23:53] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 03:24:16] "GET /admin/monitor HTTP/1.1" 500 -
+Traceback (most recent call last):
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\app.py", line 1536, in __call__
+    return self.wsgi_app(environ, start_response)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\app.py", line 1514, in wsgi_app
+    response = self.handle_exception(e)
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask_login\utils.py", line 290, in decorated_view
+    return current_app.ensure_sync(func)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\app.py", line 205, in decorated_function
+    return f(*args, **kwargs)
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\app.py", line 244, in admin_monitor
+    return render_template('admin_monitor.html', metrics=metrics, users=users)
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\templating.py", line 150, in render_template
+    return _render(app, template, context)
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\templating.py", line 131, in _render
+    rv = template.render(context)
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\templates\admin_monitor.html", line 13, in top-level template code
+    <a class="navbar-brand" href="{{ url_for('admin_index') }}">Admin Monitor</a>
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\app.py", line 1121, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\app.py", line 1110, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+    
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\werkzeug\routing\map.py", line 924, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'admin_index'. Did you mean 'admin_delete' instead?
+127.0.0.1 - - [18/Dec/2025 03:24:16] "GET /admin/monitor?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:24:16] "GET /admin/monitor?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:24:16] "GET /admin/monitor?__debugger__=yes&cmd=resource&f=console.png&s=OltcbAkGjRjBIMZA5HMa HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:24:16] "GET /admin/monitor?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\app.py:56: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+  return User.query.get(int(user_id))
+127.0.0.1 - - [18/Dec/2025 03:24:30] "GET /admin/logs HTTP/1.1" 500 -
+Traceback (most recent call last):
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\app.py", line 1536, in __call__
+    return self.wsgi_app(environ, start_response)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\app.py", line 1514, in wsgi_app
+    response = self.handle_exception(e)
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask_login\utils.py", line 290, in decorated_view
+    return current_app.ensure_sync(func)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\app.py", line 205, in decorated_function
+    return f(*args, **kwargs)
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\app.py", line 374, in admin_logs
+    return render_template('admin_logs.html', logs=logs, users_map=users_map)
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\templating.py", line 150, in render_template
+    return _render(app, template, context)
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\templating.py", line 131, in _render
+    rv = template.render(context)
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\templates\admin_logs.html", line 13, in top-level template code
+    <a class="navbar-brand" href="{{ url_for('admin_index') }}">Admin Panel</a>
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\app.py", line 1121, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\app.py", line 1110, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+    
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\werkzeug\routing\map.py", line 924, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'admin_index'. Did you mean 'admin_delete' instead?
+127.0.0.1 - - [18/Dec/2025 03:24:30] "GET /admin/logs?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:24:30] "GET /admin/logs?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:24:30] "GET /admin/logs?__debugger__=yes&cmd=resource&f=console.png&s=OltcbAkGjRjBIMZA5HMa HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:24:30] "GET /admin/logs?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:24:35] "GET /admin/users HTTP/1.1" 500 -
+Traceback (most recent call last):
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\app.py", line 1536, in __call__
+    return self.wsgi_app(environ, start_response)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\app.py", line 1514, in wsgi_app
+    response = self.handle_exception(e)
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask_login\utils.py", line 290, in decorated_view
+    return current_app.ensure_sync(func)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\app.py", line 205, in decorated_function
+    return f(*args, **kwargs)
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\app.py", line 335, in admin_users
+    return render_template('admin_users.html', users=users)
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\templating.py", line 150, in render_template
+    return _render(app, template, context)
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\templating.py", line 131, in _render
+    rv = template.render(context)
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\templates\admin_users.html", line 13, in top-level template code
+    <a class="navbar-brand" href="{{ url_for('admin_index') }}">Admin Panel</a>
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\app.py", line 1121, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\flask\app.py", line 1110, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+    
+  File "C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\.venv\Lib\site-packages\werkzeug\routing\map.py", line 924, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'admin_index'. Did you mean 'admin_delete' instead?
+127.0.0.1 - - [18/Dec/2025 03:24:35] "GET /admin/users?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:24:35] "GET /admin/users?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:24:35] "GET /admin/users?__debugger__=yes&cmd=resource&f=console.png&s=OltcbAkGjRjBIMZA5HMa HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:24:35] "GET /admin/users?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:25:35] "GET /admin/users HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:25:35] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 03:25:35] "GET /admin/users HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:25:35] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 03:25:41] "GET /admin/monitor HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:25:41] "GET /static/css/main.css HTTP/1.1" 304 -
+ * Detected change in 'C:\\Users\\USER\\felix github projects\\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\\app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 483-250-242
+ * Detected change in 'C:\\Users\\USER\\felix github projects\\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\\app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 483-250-242
+C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\app.py:56: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+  return User.query.get(int(user_id))
+127.0.0.1 - - [18/Dec/2025 03:26:58] "GET /admin/monitor HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:26:58] "GET /static/css/main.css HTTP/1.1" 304 -
+C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\app.py:56: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+  return User.query.get(int(user_id))
+127.0.0.1 - - [18/Dec/2025 03:37:53] "GET /admin/monitor HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:37:53] "GET /static/css/main.css HTTP/1.1" 200 -
+C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\app.py:56: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+  return User.query.get(int(user_id))
+127.0.0.1 - - [18/Dec/2025 03:38:14] "GET /admin/users HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:38:14] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 03:38:26] "GET /admin HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:38:26] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 03:39:02] "GET /admin/monitor HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:39:02] "GET /static/css/main.css HTTP/1.1" 304 -
+ * Detected change in 'C:\\Users\\USER\\felix github projects\\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\\app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 483-250-242
+ * Detected change in 'C:\\Users\\USER\\felix github projects\\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\\app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 483-250-242
+C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\app.py:56: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+  return User.query.get(int(user_id))
+127.0.0.1 - - [18/Dec/2025 03:40:39] "GET /admin HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:40:39] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 03:40:48] "GET /admin/logs HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:40:48] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 03:56:56] "GET /admin/logs HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:56:56] "GET /static/css/main.css HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:57:03] "GET /admin HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:57:03] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 03:57:07] "GET /admin HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:57:07] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 03:57:14] "GET /admin/users HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:57:15] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 03:57:21] "GET /admin/users HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:57:21] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 03:57:43] "GET /admin HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:57:43] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 03:57:46] "GET /admin/monitor HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:57:46] "GET /static/css/main.css HTTP/1.1" 304 -
+C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\app.py:56: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+  return User.query.get(int(user_id))
+127.0.0.1 - - [18/Dec/2025 03:57:56] "GET /admin/logs HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:57:57] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 03:58:30] "GET /admin/users HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:58:30] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 03:58:43] "POST /admin/user/2/delete HTTP/1.1" 302 -
+127.0.0.1 - - [18/Dec/2025 03:58:43] "GET /admin/users HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:58:43] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 03:58:45] "GET /admin/monitor HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:58:45] "GET /static/css/main.css HTTP/1.1" 304 -
+C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\app.py:56: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+  return User.query.get(int(user_id))
+127.0.0.1 - - [18/Dec/2025 03:58:48] "GET /admin/logs HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 03:58:48] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 14:39:26] "GET /admin/users HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 14:39:26] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 14:39:32] "GET /admin HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 14:39:32] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 14:39:36] "GET /admin/users HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 14:39:36] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 14:39:42] "GET /admin HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 14:39:42] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 14:39:47] "GET /dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 14:39:47] "GET /static/css/main.css HTTP/1.1" 304 -
+ * Detected change in 'C:\\Users\\USER\\felix github projects\\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\\cleanup_emojis.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 483-250-242
+C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\app.py:56: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+  return User.query.get(int(user_id))
+127.0.0.1 - - [18/Dec/2025 14:54:09] "GET /dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 14:54:09] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 14:55:58] "GET / HTTP/1.1" 302 -
+127.0.0.1 - - [18/Dec/2025 14:55:58] "GET /dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 14:55:58] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 14:59:56] "GET /dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 14:59:56] "GET /static/css/main.css HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 15:00:08] "GET /predict HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 15:00:08] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 15:00:47] "GET /predict HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 15:00:47] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 15:00:54] "GET /dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 15:00:54] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 15:01:06] "GET /admin HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 15:01:06] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 15:01:21] "GET /admin/monitor HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 15:01:21] "GET /static/css/main.css HTTP/1.1" 304 -
+C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\app.py:56: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+  return User.query.get(int(user_id))
+127.0.0.1 - - [18/Dec/2025 15:08:51] "GET /admin/monitor HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 15:08:51] "GET /static/css/main.css HTTP/1.1" 304 -
+C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\app.py:56: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+  return User.query.get(int(user_id))
+127.0.0.1 - - [18/Dec/2025 15:09:04] "GET /admin/export_users HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 15:09:19] "GET /?id=2e0bec85-dea0-4d42-947e-5eba34cfbb3a&vscodeBrowserReqId=1766059759151 HTTP/1.1" 302 -
+127.0.0.1 - - [18/Dec/2025 15:09:20] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 15:09:21] "GET /static/css/main.css HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 15:09:59] "GET /admin/users HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 15:09:59] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 15:10:28] "GET /admin/logs HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 15:10:28] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 15:10:37] "GET /admin/monitor HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 15:10:38] "GET /static/css/main.css HTTP/1.1" 304 -
+C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\app.py:56: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+  return User.query.get(int(user_id))
+127.0.0.1 - - [18/Dec/2025 15:10:48] "GET /admin HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 15:10:48] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 15:11:34] "POST /admin/upload_csv HTTP/1.1" 302 -
+C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\app.py:56: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+  return User.query.get(int(user_id))
+127.0.0.1 - - [18/Dec/2025 15:11:34] "GET /admin HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 15:11:34] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 15:11:45] "GET /admin HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 15:11:45] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 15:11:47] "GET /admin/logs HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 15:11:47] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 15:11:52] "GET /admin/monitor HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 15:11:52] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 15:12:47] "POST /login HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 15:12:47] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 15:12:50] "GET /register HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 15:12:50] "GET /static/css/main.css HTTP/1.1" 304 -
+C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\app.py:56: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+  return User.query.get(int(user_id))
+127.0.0.1 - - [18/Dec/2025 15:13:09] "GET / HTTP/1.1" 302 -
+127.0.0.1 - - [18/Dec/2025 15:13:09] "GET /dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 15:13:09] "GET /static/css/main.css HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 15:13:22] "GET /logout HTTP/1.1" 302 -
+127.0.0.1 - - [18/Dec/2025 15:13:22] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 15:13:22] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 15:13:46] "POST /login HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 15:13:47] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 15:13:52] "POST /login HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 15:13:53] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 15:13:57] "POST /login HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 15:13:57] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 15:14:03] "POST /login HTTP/1.1" 302 -
+127.0.0.1 - - [18/Dec/2025 15:14:03] "GET /dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 15:14:03] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 15:29:08] "GET /dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 15:32:39] "GET /dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 15:47:35] "GET /login?id=2e0bec85-dea0-4d42-947e-5eba34cfbb3a&vscodeBrowserReqId=1766062054853 HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 15:47:35] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 15:47:41] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 15:47:57] "GET /admin/monitor HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 15:47:57] "GET /static/css/main.css HTTP/1.1" 304 -
+C:\Users\USER\felix github projects\Votes-predicting-model-based-on-Social-Media-Usage-SMU-\app.py:56: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+  return User.query.get(int(user_id))
+127.0.0.1 - - [18/Dec/2025 15:48:24] "GET /admin HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 15:48:24] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 15:48:29] "GET /dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 15:48:30] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 15:48:33] "GET /logout HTTP/1.1" 302 -
+127.0.0.1 - - [18/Dec/2025 15:48:33] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 15:48:33] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 15:51:05] "GET /register HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 15:51:06] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 16:27:50] "GET /login?id=2e0bec85-dea0-4d42-947e-5eba34cfbb3a&vscodeBrowserReqId=1766064469728 HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 16:27:50] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 16:28:32] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 16:28:32] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 16:29:17] "POST /login HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 16:29:17] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 16:29:31] "GET /register HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 16:29:31] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 16:29:57] "POST /register HTTP/1.1" 302 -
+127.0.0.1 - - [18/Dec/2025 16:29:57] "GET /register HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 16:29:57] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 16:30:46] "POST /register HTTP/1.1" 302 -
+127.0.0.1 - - [18/Dec/2025 16:30:46] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 16:30:46] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 16:31:03] "POST /login HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 16:31:03] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Dec/2025 16:31:22] "POST /login HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2025 16:31:22] "GET /static/css/main.css HTTP/1.1" 304 -

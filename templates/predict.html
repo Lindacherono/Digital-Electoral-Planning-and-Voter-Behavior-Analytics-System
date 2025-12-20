@@ -1,170 +1,221 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Votes Predictor - Make Prediction</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Voter Prediction System — Predict</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="{{ url_for('static', filename='css/main.css') }}" rel="stylesheet">
     <style>
-        body {
-            background: #f5f5f5;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        }
-        .navbar {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-        }
-        .navbar-brand {
-            font-weight: bold;
-            font-size: 20px;
-        }
-        .prediction-container {
-            max-width: 600px;
-            margin: 30px auto;
-            padding: 20px;
-        }
-        .prediction-card {
-            background: white;
-            border-radius: 10px;
-            padding: 30px;
-            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
-            margin-bottom: 20px;
-        }
-        .prediction-card h2 {
-            color: #333;
-            margin-bottom: 25px;
-            text-align: center;
-        }
-        .form-control {
-            border-radius: 5px;
-            border: 1px solid #ddd;
-            padding: 10px 15px;
-            margin-bottom: 15px;
-        }
-        .form-control:focus {
-            border-color: #667eea;
-            box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
-        }
-        .btn-predict {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            border: none;
-            border-radius: 5px;
-            padding: 10px 15px;
-            width: 100%;
-            color: white;
-            font-weight: bold;
-            margin-top: 10px;
-            cursor: pointer;
-        }
-        .btn-predict:hover {
-            opacity: 0.9;
-        }
-        .btn-back {
-            background: #6c757d;
-            border: none;
-            border-radius: 5px;
-            padding: 10px 15px;
-            width: 100%;
-            color: white;
-            font-weight: bold;
-            margin-top: 10px;
-            cursor: pointer;
-            text-decoration: none;
-            display: inline-block;
-            text-align: center;
-        }
-        .btn-back:hover {
-            opacity: 0.9;
-            color: white;
-            text-decoration: none;
-        }
-        .result {
-            background: #e8f5e9;
-            border: 2px solid #4caf50;
-            border-radius: 5px;
-            padding: 20px;
-            margin-top: 20px;
-            text-align: center;
-        }
-        .result h4 {
-            color: #2e7d32;
-            margin-bottom: 10px;
-        }
-        .result p {
-            color: #1b5e20;
-            font-size: 18px;
-            margin: 0;
-            font-weight: bold;
-        }
-        .form-label {
-            color: #333;
-            font-weight: 600;
-            margin-top: 10px;
-            margin-bottom: 5px;
-        }
-        .alert {
-            margin-bottom: 20px;
-            border-radius: 5px;
-        }
+      .slider-value { font-weight: 600; color: var(--accent-teal); }
+      .form-actions { display:flex; gap:0.75rem; align-items:center; flex-wrap:wrap; }
+      .prediction-result { margin-top: 2rem; padding: 2rem; border-radius: 16px; background: rgba(16, 185, 129, 0.1); border: 1px solid rgba(16, 185, 129, 0.3); }
+      .prediction-label { font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 0.5rem; }
+      .prediction-value { font-size: 2.5rem; font-weight: 700; background: linear-gradient(135deg, #10b981, #059669); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+      .input-section { margin-bottom: 2rem; }
+      .input-section h6 { color: var(--accent-blue); font-weight: 700; margin-bottom: 1.5rem; font-size: 0.95rem; text-transform: uppercase; letter-spacing: 1px; }
     </style>
 </head>
 <body>
-    <nav class="navbar navbar-expand-lg navbar-dark">
-        <div class="container-fluid">
-            <a class="navbar-brand" href="{{ url_for('dashboard') }}">🗳️ Votes Predictor</a>
-        </div>
-    </nav>
-
-    <div class="prediction-container">
-        {% with messages = get_flashed_messages(with_categories=true) %}
-            {% if messages %}
-                {% for category, message in messages %}
-                    <div class="alert alert-{{ 'danger' if category == 'danger' else 'success' }} alert-dismissible fade show" role="alert">
-                        {{ message }}
-                        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
-                    </div>
-                {% endfor %}
-            {% endif %}
-        {% endwith %}
-
-        <div class="prediction-card">
-            <h2>Make a Prediction</h2>
-            <p style="text-align: center; color: #666; margin-bottom: 25px;">Enter social media usage data to predict voting preference</p>
-            
-            <form method="POST" action="{{ url_for('predict') }}">
-                <label class="form-label">Voter ID</label>
-                <input type="number" class="form-control" name="voter_id" value="1" required>
-
-                <label class="form-label">Age</label>
-                <input type="number" class="form-control" name="age" placeholder="Enter age" required>
-
-                <label class="form-label">Twitter Usage (posts per week)</label>
-                <input type="number" step="0.1" class="form-control" name="twitter_usage" placeholder="0-50" required>
-
-                <label class="form-label">Facebook Usage (posts per week)</label>
-                <input type="number" step="0.1" class="form-control" name="facebook_usage" placeholder="0-100" required>
-
-                <label class="form-label">Instagram Usage (posts per week)</label>
-                <input type="number" step="0.1" class="form-control" name="instagram_usage" placeholder="0-100" required>
-
-                <label class="form-label">LinkedIn Usage (posts per week)</label>
-                <input type="number" step="0.1" class="form-control" name="linkedin_usage" placeholder="0-50" required>
-
-                <label class="form-label">Sentiment Score (-1 to 1)</label>
-                <input type="number" step="0.01" class="form-control" name="sentiment_score" placeholder="-1 to 1" min="-1" max="1" required>
-
-                <button type="submit" class="btn-predict">Get Prediction</button>
-                <a href="{{ url_for('dashboard') }}" class="btn-back">Back to Dashboard</a>
-            </form>
-
-            {% if prediction %}
-            <div class="result">
-                <h4>Prediction Result</h4>
-                <p>{{ prediction }}</p>
-            </div>
-            {% endif %}
-        </div>
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="{{ url_for('dashboard') }}">Voter Prediction</a>
+      <a class="btn btn-link ms-auto" href="{{ url_for('dashboard') }}">← Back to Dashboard</a>
     </div>
+  </nav>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+  <div class="container mt-4 mb-4">
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% if messages %}
+        {% for category, message in messages %}
+          <div class="alert alert-{{ 'danger' if category == 'danger' else 'success' }} alert-dismissible fade show" role="alert">
+            {{ message }}
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+          </div>
+        {% endfor %}
+      {% endif %}
+    {% endwith %}
+
+    <div class="glass-panel fade-in">
+      <h2>Make a Prediction</h2>
+
+      <form method="POST" action="{{ url_for('predict') }}" id="predictionForm">
+        <div class="row g-3 mb-4">
+          <div class="col-md-6">
+            <label class="form-label">Age</label>
+            <input type="number" name="age" class="form-control" min="16" max="120" required>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Gender</label>
+            <select name="gender" class="form-select" required>
+              <option value="">Select</option>
+              <option value="Male">Male</option>
+              <option value="Female">Female</option>
+            </select>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Location</label>
+            <select name="location_type" class="form-select" required>
+              <option value="">Select</option>
+              <option value="Urban">Urban</option>
+              <option value="Rural">Rural</option>
+              <option value="Suburban">Suburban</option>
+            </select>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Education</label>
+            <select name="education" class="form-select" required>
+              <option value="">Select</option>
+              <option value="High School">High School</option>
+              <option value="Bachelor">Bachelor</option>
+              <option value="Master">Master</option>
+            </select>
+          </div>
+          <div class="col-md-12">
+            <label class="form-label">News Source</label>
+            <select name="media_source" class="form-select" required>
+              <option value="">Select</option>
+              <option value="TV">Television</option>
+              <option value="Social Media">Social Media</option>
+              <option value="Radio">Radio</option>
+              <option value="Newspaper">Newspaper</option>
+            </select>
+          </div>
+          <div class="col-md-12">
+            <label class="form-label">Sentiment Score <span id="s-val" class="slider-value">0.50</span></label>
+            <input type="range" class="form-range" min="-1" max="1" step="0.01" name="sentiment_score" id="sentiment" value="0.5">
+          </div>
+          <div class="col-md-12">
+            <label class="form-label">Candidate (optional)</label>
+            <input type="text" name="candidate_name" class="form-control" placeholder="Name">
+          </div>
+        </div>
+
+        <!-- Error/Success Messages -->
+        <div id="errorMessage" class="error-message"></div>
+        <div id="successMessage" class="success-message"></div>
+
+        <!-- Action Buttons -->
+        <div class="col-12 form-actions mt-4">
+          <button type="submit" class="btn btn-primary" style="padding: 0.85rem 2rem;" id="submitBtn">Generate Prediction</button>
+          <button type="button" id="fill-sample" class="btn btn-secondary">Use Example Data</button>
+          <button type="button" id="clear" class="btn btn-outline-secondary">Clear Form</button>
+        </div>
+      </form>
+
+      <!-- Prediction Result Display -->
+      {% if prediction %}
+        <div class="prediction-result glow-pulse">
+          <div class="prediction-label">Model Forecast</div>
+          <div class="prediction-value">{{ prediction }}</div>
+          {% if custom_candidate %}
+            <div style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid rgba(255,255,255,0.1);">
+              <div class="prediction-label">Your Reference Candidate</div>
+              <p style="font-size: 1.3rem; color: var(--accent-amber); margin: 0;">{{ custom_candidate }}</p>
+            </div>
+          {% endif %}
+        </div>
+      {% endif %}
+    </div>
+  </div>
+
+  <!-- Spinner Overlay -->
+  <div id="spinnerOverlay" class="spinner-overlay">
+    <div style="text-align: center;">
+      <div class="spinner"></div>
+      <div class="spinner-text">Processing prediction...</div>
+    </div>
+  </div>
+
+  <!-- Theme Toggle Button -->
+  <button id="themeToggle" class="theme-toggle" title="Toggle Light/Dark Mode">🌙</button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    function $(id){return document.getElementById(id)}
+    
+    // Theme Toggle
+    const themeToggle = $('themeToggle');
+    const savedTheme = localStorage.getItem('theme') || 'dark';
+    
+    function setTheme(theme) {
+      if(theme === 'light') {
+        document.body.classList.add('light-mode');
+        themeToggle.textContent = '☀️';
+        localStorage.setItem('theme', 'light');
+      } else {
+        document.body.classList.remove('light-mode');
+        themeToggle.textContent = '🌙';
+        localStorage.setItem('theme', 'dark');
+      }
+    }
+    
+    setTheme(savedTheme);
+    
+    themeToggle.addEventListener('click', () => {
+      const currentTheme = localStorage.getItem('theme') || 'dark';
+      setTheme(currentTheme === 'dark' ? 'light' : 'dark');
+    });
+    
+    // Update sentiment slider display
+    const sentiment = $('sentiment');
+    if(sentiment) {
+      const updateSentiment = ()=> $('s-val').textContent = parseFloat(sentiment.value).toFixed(2);
+      sentiment.addEventListener('input', updateSentiment);
+      updateSentiment();
+    }
+    
+    // Form submission with spinner
+    const predictionForm = $('predictionForm');
+    const submitBtn = $('submitBtn');
+    const errorMsg = $('errorMessage');
+    const successMsg = $('successMessage');
+    const spinner = $('spinnerOverlay');
+    
+    predictionForm.addEventListener('submit', (e) => {
+      errorMsg.classList.remove('show');
+      successMsg.classList.remove('show');
+      
+      // Show spinner
+      spinner.classList.add('active');
+      submitBtn.classList.add('btn-loading');
+      
+      // Simulate prediction delay
+      setTimeout(() => {
+        spinner.classList.remove('active');
+        submitBtn.classList.remove('btn-loading');
+        successMsg.textContent = 'Prediction generated successfully!';
+        successMsg.classList.add('show');
+      }, 2000);
+    });
+    
+    // Sample data button
+    document.getElementById('fill-sample').addEventListener('click', ()=>{
+      document.querySelector('input[name="age"]').value = 35;
+      document.querySelector('select[name="gender"]').value = 'Male';
+      document.querySelector('select[name="location_type"]').value = 'Urban';
+      document.querySelector('select[name="education"]').value = 'Bachelor';
+      document.querySelector('select[name="media_source"]').value = 'Social Media';
+      if($('sentiment')) $('sentiment').value = 0.65;
+      if($('s-val')) $('s-val').textContent = '0.65';
+      document.querySelector('input[name="candidate_name"]').value = 'Sample Candidate';
+      errorMsg.classList.remove('show');
+      successMsg.classList.remove('show');
+    });
+
+    // Clear button
+    document.getElementById('clear').addEventListener('click', ()=>{
+      document.querySelector('input[name="age"]').value = '';
+      document.querySelector('select[name="gender"]').value = '';
+      document.querySelector('select[name="location_type"]').value = '';
+      document.querySelector('select[name="education"]').value = '';
+      document.querySelector('select[name="media_source"]').value = '';
+      if($('sentiment')) $('sentiment').value = 0;
+      if($('s-val')) $('s-val').textContent = '0.00';
+      document.querySelector('input[name="candidate_name"]').value = '';
+      errorMsg.classList.remove('show');
+      successMsg.classList.remove('show');
+    });
+  </script>
 </body>
 </html>

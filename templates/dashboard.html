@@ -3,117 +3,110 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Votes Predictor - Dashboard</title>
+    <title>Voter Prediction System — Dashboard</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="{{ url_for('static', filename='css/main.css') }}" rel="stylesheet">
     <style>
-        body {
-            background: #f5f5f5;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        }
-        .navbar {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-        }
-        .navbar-brand {
-            font-weight: bold;
-            font-size: 20px;
-        }
-        .dashboard-container {
-            max-width: 1200px;
-            margin: 30px auto;
-            padding: 20px;
-        }
-        .welcome-card {
-            background: white;
-            border-radius: 10px;
-            padding: 30px;
-            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
-            margin-bottom: 30px;
-        }
-        .welcome-card h1 {
-            color: #333;
-            margin-bottom: 10px;
-        }
-        .welcome-card p {
-            color: #666;
-            margin: 0;
-        }
-        .action-buttons {
-            display: flex;
-            gap: 10px;
-            margin-top: 20px;
-        }
-        .btn-action {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            border: none;
-            padding: 10px 20px;
-            border-radius: 5px;
-            text-decoration: none;
-            cursor: pointer;
-        }
-        .btn-action:hover {
-            opacity: 0.9;
-            color: white;
-            text-decoration: none;
-        }
-        .btn-logout {
-            background: #dc3545;
-        }
+      .nav-divider { width: 1px; height: 24px; background: rgba(255,255,255,0.2); margin: 0 1rem; }
+      .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 2rem; }
+      .feature-card { border-left: 3px solid var(--accent-teal); transition: all 0.3s ease; cursor: pointer; }
+      .feature-card:hover { border-left-color: var(--accent-blue); transform: translateY(-4px); box-shadow: 0 12px 40px rgba(37, 99, 235, 0.15); }
+      .feature-icon { font-size: 2rem; margin-bottom: 1rem; display: inline-block; animation: float 3s ease-in-out infinite; }
+      @keyframes float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-8px); } }
+      .dashboard-hero { margin: 2rem 0; animation: slideInDown 0.6s ease-out; }
+      @keyframes slideInDown { from { opacity: 0; transform: translateY(-20px); } to { opacity: 1; transform: translateY(0); } }
+      .cta-buttons { display: flex; gap: 1rem; margin-top: 2rem; flex-wrap: wrap; }
+      .badge-pill { background: rgba(8, 145, 178, 0.2); border: 1px solid var(--accent-teal); color: var(--accent-teal); padding: 0.5rem 1rem; border-radius: 20px; font-size: 0.85rem; animation: pulse 2s ease-in-out infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 0.8; } 50% { opacity: 1; } }
     </style>
 </head>
 <body>
-    <nav class="navbar navbar-expand-lg navbar-dark">
+    <nav class="navbar navbar-expand-lg sticky-top">
         <div class="container-fluid">
-            <a class="navbar-brand" href="#">🗳️ Votes Predictor</a>
+            <a class="navbar-brand" href="#">Voter Prediction</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
+                <ul class="navbar-nav ms-auto align-items-center">
                     <li class="nav-item">
-                        <span class="nav-link">Welcome, {{ username }}!</span>
+                        <span class="nav-link" style="color: var(--text-secondary);">{{ username }}</span>
                     </li>
+                    <div class="nav-divider"></div>
+                    {% if current_user.is_authenticated and current_user.is_admin %}
                     <li class="nav-item">
-                        <a class="nav-link" href="{{ url_for('logout') }}">Logout</a>
+                        <a class="nav-link" href="{{ url_for('admin') }}" style="color: var(--accent-amber);">Admin</a>
+                    </li>
+                    {% endif %}
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ url_for('logout') }}" style="color: var(--danger-color);">Sign Out</a>
                     </li>
                 </ul>
             </div>
         </div>
     </nav>
 
-    <div class="dashboard-container">
+    <div class="container mt-4">
         {% with messages = get_flashed_messages(with_categories=true) %}
-            {% if messages %}
-                {% for category, message in messages %}
-                    <div class="alert alert-{{ 'danger' if category == 'danger' else 'success' }} alert-dismissible fade show" role="alert">
-                        {{ message }}
-                        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
-                    </div>
-                {% endfor %}
-            {% endif %}
+          {% if messages %}
+            {% for category, message in messages %}
+              <div class="alert alert-{{ 'danger' if category == 'danger' else 'success' }} alert-dismissible fade show" role="alert" style="animation: slideDown 0.3s ease-out;">
+                {{ message }}
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+              </div>
+            {% endfor %}
+          {% endif %}
         {% endwith %}
 
-        <div class="welcome-card">
-            <h1>Welcome to Votes Predictor</h1>
-            <p>Use our machine learning model to predict voting preferences based on social media usage patterns.</p>
-            <div class="action-buttons">
-                <a href="{{ url_for('predict') }}" class="btn-action">Make Prediction</a>
-                <a href="{{ url_for('logout') }}" class="btn-action btn-logout">Logout</a>
+        <div class="glass-panel dashboard-hero fade-in">
+            <h1>Welcome to Voter Prediction Analytics</h1>
+            <p style="font-size: 1.1rem; margin-bottom: 1.5rem;">A data-driven platform for electoral forecasting powered by machine learning and transparent modeling principles.</p>
+            <div class="cta-buttons">
+                <a href="{{ url_for('predict') }}" class="btn btn-primary" style="padding: 0.85rem 2rem;">Make Prediction</a>
+                <a href="{{ url_for('logout') }}" class="btn btn-secondary">Sign Out</a>
+            </div>
+            <div style="margin-top: 1.5rem;">
+                <span class="badge-pill">Real-time Analysis</span>
+                <span class="badge-pill" style="margin-left: 0.5rem;">Explainable AI</span>
+                <span class="badge-pill" style="margin-left: 0.5rem;">Secure Sessions</span>
             </div>
         </div>
 
-        <div class="row">
-            <div class="col-md-6">
-                <div class="welcome-card">
-                    <h5>📊 About This Model</h5>
-                    <p>Our decision tree classifier analyzes social media usage patterns to predict voting preferences with high accuracy.</p>
-                </div>
+        <div class="feature-grid">
+            <div class="glass-panel feature-card">
+                <div class="feature-icon">1</div>
+                <h5>Prediction Engine</h5>
+                <p>Our decision tree classifier analyzes demographic factors, media sources, and sentiment patterns to forecast voting behavior with measurable accuracy and confidence intervals.</p>
             </div>
-            <div class="col-md-6">
-                <div class="welcome-card">
-                    <h5>🔒 Session Security</h5>
-                    <p>Your data is protected with secure sessions. Each user has their own session for data privacy and security.</p>
-                </div>
+
+            <div class="glass-panel feature-card">
+                <div class="feature-icon">2</div>
+                <h5>Privacy & Security</h5>
+                <p>Your analytical sessions are encrypted and isolated. Each prediction is logged for transparency and audit purposes, with user consent at the core of our design.</p>
+            </div>
+
+            <div class="glass-panel feature-card">
+                <div class="feature-icon">3</div>
+                <h5>Real-Time Insights</h5>
+                <p>Instant analysis with confidence bands and probability distributions. Hover over predictions to reveal contributing factors, weights, and statistical foundations.</p>
+            </div>
+
+            <div class="glass-panel feature-card">
+                <div class="feature-icon">4</div>
+                <h5>Data Transparency</h5>
+                <p>All metrics, algorithms, and model parameters are visible. Admin dashboards provide deep introspection into model behavior, training data, and predictive performance.</p>
+            </div>
+
+            <div class="glass-panel feature-card">
+                <div class="feature-icon">5</div>
+                <h5>Explainable Predictions</h5>
+                <p>No black-box results here. Each forecast includes attribution analysis showing which demographic segments and media factors influenced the outcome most.</p>
+            </div>
+
+            <div class="glass-panel feature-card">
+                <div class="feature-icon">6</div>
+                <h5>Continuous Learning</h5>
+                <p>Model performance metrics update in real-time as new data arrives. Admins can upload new datasets to retrain and refine predictions for emerging trends.</p>
             </div>
         </div>
     </div>
