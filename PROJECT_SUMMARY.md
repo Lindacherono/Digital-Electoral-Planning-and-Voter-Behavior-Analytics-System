@@ -44,7 +44,7 @@ A **production-ready, Instagram-inspired, full-stack machine learning web applic
 
 ---
 
-## ️ File Inventory
+## File Inventory
 
 ### Core Application
 -  `app.py` (478 lines)  Flask application with all routes
@@ -101,14 +101,14 @@ python app.py
  Blue (#2563eb)     Primary actions, trust
  Teal (#0891b2)     Data, success, analytics
  Amber (#d97706)    Warnings, emphasis
-⬛ Dark (#0f1419)      Main background
+Dark (#0f1419)      Main background
  Secondary (#1a1f2e)  Elevated surfaces
 ```
 
 ### Components
 ```
  Glass Panels       Main containers with backdrop blur
-️ Badges             Status indicators (color-coded)
+Badges             Status indicators (color-coded)
  Buttons            Primary (gradient), Secondary, Outline
  Forms              Dark inputs with teal focus states
  Tables             Modern design, hover feedback
@@ -117,11 +117,11 @@ python app.py
 
 ### Animations
 ```
-⬇️  fadeIn             600ms smooth page entrance
-⬆️  slideDown          300ms alert notification
+fadeIn             600ms smooth page entrance
+slideDown          300ms alert notification
  glowPulse          3s breathing effect (predictions)
-🪁 float              3s floating icons
-⭕ spin               600ms loading spinner
+float              3s floating icons
+spin               600ms loading spinner
  ripple             600ms button click
 ```
 
@@ -318,7 +318,7 @@ Study these in order:
 
 ---
 
-## 🆘 Support
+## Support
 
 ### Quick Help
 1. **Installation issue?** → See DOCUMENTATION.md "Troubleshooting"
@@ -379,7 +379,7 @@ You now have a **professional-grade, full-stack application** that combines:
 
 ---
 
-**Made with ️ for your success** ️
+**Made for your success.**
 
 **Version**: 1.0 Complete  
 **Date**: December 2025  

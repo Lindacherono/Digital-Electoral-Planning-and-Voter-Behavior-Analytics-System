@@ -33,7 +33,7 @@ python app.py
  Blue:   #2563eb  (Actions)
  Teal:   #0891b2  (Data/Success)
  Amber:  #d97706  (Warnings)
-⬛ Dark:   #0f1419  (Background)
+Dark:   #0f1419  (Background)
  Gray:   #1a1f2e  (Secondary)
  Text:   #f0f4f8  (Primary)
 ```
@@ -88,7 +88,7 @@ Age,Gender,Location Type,Education,Media Source,Sentiment Score,Voting Preferenc
 
 ---
 
-## ️ Admin Tasks
+## Admin Tasks
 
 ### User Management
 1. Go to `/admin/users`
@@ -173,7 +173,7 @@ Result: Dark input with teal focus state
 
 ---
 
-## ️ Animation Timings
+## Animation Timings
 
 | Animation | Duration | Where Used |
 |-----------|----------|-----------|
@@ -289,7 +289,7 @@ Say: "Full-stack application demonstrating Flask, scikit-learn, Bootstrap, respo
 
 ---
 
-## 🆘 When You Need Help
+## When You Need Help
 
 1. **Installation issue?** → README.md "Troubleshooting"
 2. **Code question?** → DOCUMENTATION.md "Development Guide"

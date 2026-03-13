@@ -6,7 +6,7 @@ December 18, 2025 — All improvements from the DESIGN_CASE_STUDY.md roadmap hav
 
 ## What Was Improved
 
-### 1. Loading States - Add Spinners During Model Predictions ✅
+### 1. Loading States - Add Spinners During Model Predictions
 
 **Implementation**:
 - Added CSS spinner animations (`@keyframes spin`)
@@ -35,7 +35,7 @@ December 18, 2025 — All improvements from the DESIGN_CASE_STUDY.md roadmap hav
 
 ---
 
-### 2. Error Handling - More Detailed Error Messages for CSV Uploads ✅
+### 2. Error Handling - More Detailed Error Messages for CSV Uploads
 
 **Implementation**:
 - Added `.error-message` and `.success-message` CSS classes with styling
@@ -66,7 +66,7 @@ if (file.size > maxSize) {
 
 ---
 
-### 3. Dark/Light Mode Toggle ✅
+### 3. Dark/Light Mode Toggle
 
 **Implementation**:
 - Added CSS variables for light mode (`--light-mode: 1`)
@@ -76,7 +76,7 @@ if (file.size > maxSize) {
 - Smooth transitions between themes
 
 **Features**:
-- Button shows 🌙 in dark mode, ☀️ in light mode
+- Toggle button indicates the current theme (dark or light mode)
 - Automatically restores user's previous theme choice
 - All components automatically adapt to light/dark theme
 - Hover effects and transitions for smooth interaction
@@ -98,7 +98,7 @@ body.light-mode {
 
 ---
 
-### 4. Explainability - Tooltips Showing Feature Importance ✅
+### 4. Explainability - Tooltips Showing Feature Importance
 
 **Implementation**:
 - Added `.tooltip-icon` component with hover tooltips
@@ -140,7 +140,7 @@ body.light-mode {
 
 ---
 
-### 5. Mobile Testing & Responsive Design Enhancements ✅
+### 5. Mobile Testing & Responsive Design Enhancements
 
 **Improvements Made**:
 - Fixed theme toggle button positioning for mobile (45px, bottom-right)
@@ -246,8 +246,8 @@ uploadBtn.classList.add('btn-loading')
 5. Success message appears
 
 ### 2. Test Dark/Light Mode
-1. Click the 🌙 button (bottom-right)
-2. UI switches to light mode (☀️ button)
+1. Click the theme toggle button (bottom-right)
+2. UI switches to light mode
 3. Click again to return to dark mode
 4. Refresh page - theme persists
 
@@ -299,11 +299,11 @@ uploadBtn.classList.add('btn-loading')
 
 **Phase 2 Improvements: 100% COMPLETE**
 
-- Loading states ✅
-- Error handling ✅
-- Mobile testing ✅
-- Dark/Light toggle ✅
-- Explainability tooltips ✅
+- Loading states
+- Error handling
+- Mobile testing
+- Dark/Light toggle
+- Explainability tooltips
 
 **Ready for deployment or further enhancement!**
 

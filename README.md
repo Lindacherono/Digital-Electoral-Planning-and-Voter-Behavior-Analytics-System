@@ -8,10 +8,10 @@
 
 This system combines scikit-learn machine learning with a full-stack Flask web application to provide:
 
-- **🎯 Prediction Engine**: DecisionTree classifier predicting voting preference from 6 demographic/media features
-- **👥 User Authentication**: Secure login/registration with session management
+- **Prediction Engine**: DecisionTree classifier predicting voting preference from 6 demographic/media features
+- **User Authentication**: Secure login/registration with session management
 - **Admin Dashboard**: User management, model retraining, performance monitoring, and audit logging
-- **📊 Analytics**: Real-time model metrics (accuracy, confusion matrix, classification reports)
+- **Analytics**: Real-time model metrics (accuracy, confusion matrix, classification reports)
 - **Modern UI**: Instagram-inspired glass-morphism design with dark theme and smooth animations
 
 ---
@@ -19,17 +19,17 @@ This system combines scikit-learn machine learning with a full-stack Flask web a
 ## Key Features
 
 ### For Regular Users
-- ✅ **Intuitive Prediction Form**: Guided input with dropdowns, sliders, and sample data
-- ✅ **Real-Time Feedback**: Instant result display with confidence indicators
-- ✅ **Custom Candidates**: Enter your own candidate name for comparison
-- ✅ **Privacy-First**: Secure sessions with encrypted passwords
+- **Intuitive Prediction Form**: Guided input with dropdowns, sliders, and sample data
+- **Real-Time Feedback**: Instant result display with confidence indicators
+- **Custom Candidates**: Enter your own candidate name for comparison
+- **Privacy-First**: Secure sessions with encrypted passwords
 
 ### For Administrators
-- ✅ **User Management**: Promote/demote admins, remove users with audit trails
-- ✅ **Model Retraining**: Upload new CSV files to retrain the model dynamically
-- ✅ **Performance Monitoring**: View accuracy, confusion matrices, classification metrics
-- ✅ **Audit Logs**: Complete system activity log for compliance and debugging
-- ✅ **Data Export**: CSV export of all registered users
+- **User Management**: Promote/demote admins, remove users with audit trails
+- **Model Retraining**: Upload new CSV files to retrain the model dynamically
+- **Performance Monitoring**: View accuracy, confusion matrices, classification metrics
+- **Audit Logs**: Complete system activity log for compliance and debugging
+- **Data Export**: CSV export of all registered users
 
 ---
 
@@ -149,7 +149,7 @@ This system combines scikit-learn machine learning with a full-stack Flask web a
 
 ---
 
-## 📖 Usage Guide
+## Usage Guide
 
 ### Making Predictions
 
@@ -193,7 +193,7 @@ This system combines scikit-learn machine learning with a full-stack Flask web a
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 Votes-predicting-model-based-on-Social-Media-Usage-SMU-/
@@ -234,35 +234,35 @@ The application implements a **modern Instagram-inspired aesthetic** with:
 - **Responsive Design**: Mobile-first approach, tested on all breakpoints
 - **Accessibility**: WCAG AA compliant with clear focus states and semantic HTML
 
-**📚 Detailed Design Documentation**: See [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md)
+**Detailed Design Documentation**: See [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md)
 
-**📖 UI/UX Case Study**: See [DESIGN_CASE_STUDY.md](DESIGN_CASE_STUDY.md)
+**UI/UX Case Study**: See [DESIGN_CASE_STUDY.md](DESIGN_CASE_STUDY.md)
 
 ---
 
 ## Security Features
 
 ### Authentication & Authorization
-- ✅ Passwords hashed with werkzeug security
-- ✅ Session-based authentication with Flask-Login
-- ✅ Admin-required decorators on sensitive routes
-- ✅ CSRF protection via Flask session handling
+- Passwords hashed with werkzeug security
+- Session-based authentication with Flask-Login
+- Admin-required decorators on sensitive routes
+- CSRF protection via Flask session handling
 
 ### Data Protection
-- ✅ SQLite database with proper schema
-- ✅ Secure file upload validation (CSV only, size limits)
-- ✅ Input sanitization for form fields
-- ✅ No sensitive data in client-side storage
+- SQLite database with proper schema
+- Secure file upload validation (CSV only, size limits)
+- Input sanitization for form fields
+- No sensitive data in client-side storage
 
 ### Audit & Compliance
-- ✅ Complete activity logging system
-- ✅ Admin action audit trail
-- ✅ User login/logout tracking
-- ✅ Prediction request logging
+- Complete activity logging system
+- Admin action audit trail
+- User login/logout tracking
+- Prediction request logging
 
 ---
 
-## 🧪 Testing
+## Testing
 
 ### Manual Testing Checklist
 
@@ -299,7 +299,7 @@ Age,Gender,Location Type,Education,Media Source,Sentiment Score,Voting Preferenc
 
 ---
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### "Feature names don't match" Error
 **Cause**: CSV has extra columns (like "Voter ID") not in training set  
@@ -355,7 +355,7 @@ Age,Gender,Location Type,Education,Media Source,Sentiment Score,Voting Preferenc
 
 ---
 
-## 📝 Dependencies
+## Dependencies
 
 See `requirements.txt`:
 ```
@@ -370,9 +370,9 @@ Werkzeug==2.3.0
 
 ---
 
-## 🚦 Development Roadmap
+## Development Roadmap
 
-### Completed ✅
+### Completed
 - Machine learning model training & prediction
 - Web application with Flask
 - User authentication & session management
@@ -397,7 +397,7 @@ Werkzeug==2.3.0
 
 ---
 
-## 👥 Contributing
+## Contributing
 
 Contributions welcome! Please:
 1. Fork the repository
@@ -408,13 +408,13 @@ Contributions welcome! Please:
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License — see [LICENSE](LICENSE) file for details.
 
 ---
 
-## 📧 Contact & Support
+## Contact & Support
 
 **Project Lead**: Development Team  
 **Last Updated**: December 2025  
@@ -425,21 +425,21 @@ This project is licensed under the MIT License — see [LICENSE](LICENSE) file f
 ## Educational Value
 
 This project demonstrates:
-- ✅ End-to-end machine learning pipeline
-- ✅ Full-stack web application development
-- ✅ Database design and ORM usage
-- ✅ User authentication & authorization
-- ✅ Modern UI/UX design principles
-- ✅ Responsive web design
-- ✅ API design and RESTful principles
-- ✅ Security best practices
-- ✅ Audit logging and compliance
+- End-to-end machine learning pipeline
+- Full-stack web application development
+- Database design and ORM usage
+- User authentication & authorization
+- Modern UI/UX design principles
+- Responsive web design
+- API design and RESTful principles
+- Security best practices
+- Audit logging and compliance
 
 **Perfect for**: Portfolio projects, final-year computer science coursework, or learning full-stack development.
 
 ---
 
-## 🎉 Acknowledgments
+## Acknowledgments
 
 - **scikit-learn**: Powerful ML library
 - **Flask**: Lightweight Python web framework
@@ -448,4 +448,4 @@ This project demonstrates:
 
 ---
 
-**Made with ❤️ for transparent, trustworthy AI** 🗳️
+Made for transparent, trustworthy AI.

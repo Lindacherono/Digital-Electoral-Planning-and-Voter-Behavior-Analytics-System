@@ -111,7 +111,7 @@ Translating a complex scikit-learn DecisionTree model into an interface where:
 
 **Solution**:
 - Centered glass-morphic card with breathing room
-- Gradient branding (️ emoji with multi-color gradient)
+- Gradient branding (multi-color gradient accent)
 - Semantic form labels for clarity
 - Fade-in animation adds approachability
 

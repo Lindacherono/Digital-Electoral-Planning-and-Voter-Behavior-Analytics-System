@@ -384,14 +384,14 @@ tbody tr:hover {
 ```html
 <form method="post" 
       action="{{ url_for('admin_delete', user_id=user.id) }}"
-      onsubmit="return confirm('️ Permanently delete this user? This cannot be undone.');">
+      onsubmit="return confirm('Permanently delete this user? This cannot be undone.');">
   <button type="submit" class="btn btn-outline-danger"> Delete</button>
 </form>
 ```
 
 **Purpose**: 
 - Prevents accidental deletions
-- Emoji (️) adds visual weight
+- Icon adds visual weight
 - Message is clear and actionable
 
 ---
@@ -540,7 +540,7 @@ fetch(form.action, { method: 'POST' })
 ```html
 <div class="feature-value" title="Age is the most influential factor (importance: 0.42)">
   <strong>Age</strong>: 35
-  <span class="info-icon">ℹ️</span>
+  <span class="info-icon">i</span>
 </div>
 
 <style>
