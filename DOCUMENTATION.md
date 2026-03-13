@@ -32,6 +32,21 @@ A **full-stack machine learning web application** that predicts voting preferenc
  Provide comprehensive audit/compliance features  
  Showcase modern design (Instagram-inspired)  
 
+### Digital Electoral Planning and Voter Behavior Analytics System
+
+Public Administration contribution by **Lindah Cherono**.
+
+- Supported electoral planning and management by developing a data-informed system for analyzing voter behavior and participation trends.
+- Enhanced evidence-based policy formulation by generating analytical reports to guide electoral strategy, civic engagement initiatives, and institutional preparedness.
+- Strengthened transparency and accountability in electoral processes through structured data management, audit trails, and standardized reporting procedures.
+- Facilitated strategic resource allocation by providing insights that assist administrators in planning voter outreach programs and deployment of electoral personnel.
+- Promoted good governance principles by improving accuracy, reliability, and accessibility of electoral information for institutional decision-makers.
+- Enabled performance monitoring and evaluation of voter engagement initiatives using measurable indicators and trend assessments.
+- Improved administrative efficiency by streamlining data handling processes and reducing manual workload in electoral offices.
+- Supported stakeholder coordination among election officials, policy planners, and institutional leaders through centralized information management systems.
+- Contributed to institutional risk assessment by identifying participation gaps and potential challenges affecting inclusive civic processes.
+- Advanced digital governance and public sector modernization efforts by integrating structured information systems into electoral administration frameworks.
+
 ---
 
 ## Quick Start

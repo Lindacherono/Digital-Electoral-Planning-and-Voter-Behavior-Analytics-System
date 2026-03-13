@@ -409,6 +409,7 @@ Contributions welcome! Please:
 ### Contributors
 
 - Lindah Cherono (Cheronolindah5@gmail.com) — Public Administration (model governance; public administration guidelines and terminology)
+  - See `DOCUMENTATION.md` for the Public Administration use case: "Digital Electoral Planning and Voter Behavior Analytics System"
 
 ---
 
