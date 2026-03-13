@@ -406,6 +406,10 @@ Contributions welcome! Please:
 4. Push to branch (`git push origin feature/amazing-feature`)
 5. Open pull request
 
+### Contributors
+
+- Lindah Cherono (Cheronolindah5@gmail.com) — Public Administration (model governance; public administration guidelines and terminology)
+
 ---
 
 ## License
