@@ -36,16 +36,41 @@ A **full-stack machine learning web application** that predicts voting preferenc
 
 Public Administration contribution by **Lindah Cherono**.
 
-- Supported electoral planning and management by developing a data-informed system for analyzing voter behavior and participation trends.
-- Enhanced evidence-based policy formulation by generating analytical reports to guide electoral strategy, civic engagement initiatives, and institutional preparedness.
-- Strengthened transparency and accountability in electoral processes through structured data management, audit trails, and standardized reporting procedures.
-- Facilitated strategic resource allocation by providing insights that assist administrators in planning voter outreach programs and deployment of electoral personnel.
-- Promoted good governance principles by improving accuracy, reliability, and accessibility of electoral information for institutional decision-makers.
-- Enabled performance monitoring and evaluation of voter engagement initiatives using measurable indicators and trend assessments.
-- Improved administrative efficiency by streamlining data handling processes and reducing manual workload in electoral offices.
-- Supported stakeholder coordination among election officials, policy planners, and institutional leaders through centralized information management systems.
-- Contributed to institutional risk assessment by identifying participation gaps and potential challenges affecting inclusive civic processes.
-- Advanced digital governance and public sector modernization efforts by integrating structured information systems into electoral administration frameworks.
+This project can be used as a decision-support system for public administration work in electoral planning, policy analysis, and governance controls. In the current implementation, the system focuses on **voting preference prediction** and **administrative oversight** (access control, audit logging, standardized workflows) rather than official election results.
+
+#### Public Administration outcomes (as implemented)
+
+- Supported electoral planning and management by providing a data-informed system for analyzing voter behavior indicators and preference patterns from structured datasets.
+- Enhanced evidence-based policy formulation by producing model performance summaries (accuracy, confusion matrix, classification report) that inform how reliable the evidence is before it is used for strategy.
+- Strengthened transparency and accountability through structured data management (CSV ingestion and validation), audit trails (admin logs), and standardized administrative procedures (role-based access).
+- Facilitated strategic resource allocation by enabling segmentation by demographic/media exposure variables (as present in the training CSV) to guide outreach planning assumptions.
+- Promoted good governance principles by improving consistency, reliability checks, and accessibility of analytical outputs for institutional decision-makers.
+- Enabled performance monitoring and evaluation using measurable indicators already exposed in the system (model accuracy, sample size, classification metrics) and a documented process for periodic review.
+- Improved administrative efficiency by streamlining upload, validation, retraining, and reporting steps into a single administrative workflow.
+- Supported stakeholder coordination by centralizing the operational interface for administrators (user management, model updates, monitoring, and logs).
+- Contributed to institutional risk assessment by making data quality issues and model limitations visible (validation errors, feature mismatch errors, monitoring outputs).
+- Advanced digital governance and public sector modernization by integrating structured information management into electoral administration routines.
+
+#### Alignment map: Lindah's work to system functions
+
+| Public Administration objective | How the system supports it today | Where in the system |
+|---|---|---|
+| Electoral planning and management | Uses structured datasets to retrain and operationalize a voter-preference model for scenario exploration and planning assumptions | Admin workflow: `/admin` and `/admin/upload_csv` |
+| Evidence-based policy formulation | Produces measurable model performance outputs so policy briefs reference validated evidence | Model monitoring: `/admin/monitor` |
+| Transparency and accountability | Records administrative actions and prediction requests, creating an auditable trail of activity | Audit logs: `/admin/logs` and `Log` table |
+| Standardized reporting procedures | Enforces required CSV schema and standard feature names to avoid ad-hoc reporting and inconsistent indicators | CSV validation in `/admin/upload_csv` |
+| Institutional preparedness and oversight | Controls administrator capabilities via role-based access, reducing unauthorized changes and supporting governance controls | `admin_required` decorator; user roles in `User.is_admin` |
+| Stakeholder coordination | Centralizes data updates, monitoring, and access management in one interface | Admin hub: `/admin`, `/admin/users`, `/admin/monitor`, `/admin/logs` |
+| Administrative efficiency | Reduces manual handling by automating ingestion, encoding, training, saving, and reuse of the model/encoders | `decision_tree_model.pkl`, `encoders.pkl` created by `/admin/upload_csv` |
+| Performance monitoring and evaluation | Tracks measurable indicators (accuracy, confusion matrix, classification report) and ties them to the current dataset size | `/admin/monitor` metrics panel |
+
+#### Recommended Public Administration workflow (practical use)
+
+1. Establish governance controls: create admin accounts and restrict model retraining to authorized staff only.
+2. Define standardized indicators: keep a stable CSV schema (the required columns) and document what each feature means in public administration terms.
+3. Update datasets periodically: upload updated CSV data through the admin panel to retrain the model in a controlled way.
+4. Validate evidence quality: review monitoring outputs before using insights in policy briefs, civic engagement plans, or operational planning documents.
+5. Maintain accountability: review the audit logs as part of compliance checks and post-activity reviews.
 
 ---
 
