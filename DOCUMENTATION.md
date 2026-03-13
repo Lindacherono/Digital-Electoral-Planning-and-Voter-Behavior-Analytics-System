@@ -34,7 +34,7 @@ A **full-stack machine learning web application** that predicts voting preferenc
 
 ### Digital Electoral Planning and Voter Behavior Analytics System
 
-Public Administration contribution by **Lindah Cherono**.
+Public Administration contribution by **Lindah Cherono (Cheronolindah5@gmail.com)**.
 
 This project can be used as a decision-support system for public administration work in electoral planning, policy analysis, and governance controls. In the current implementation, the system focuses on **voting preference prediction** and **administrative oversight** (access control, audit logging, standardized workflows) rather than official election results.
 
